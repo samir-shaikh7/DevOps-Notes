@@ -71,347 +71,360 @@ Grafana  (dashboards and alerts)
 
 > Click a part to open its list of topics.
 
+**⚡ Quick Jump:** [🌿 Git & GitHub](#part-1) • [📦 Maven](#part-2) • [⚙️ Jenkins](#part-3) • [🔍 SonarQube](#part-4) • [🗄️ Nexus Repository](#part-5) • [🐳 Docker](#part-6) • [☸️ Kubernetes](#part-7) • [🏗️ Terraform](#part-8) • [🅰️ Ansible](#part-9) • [🔥 Prometheus](#part-10) • [📊 Grafana](#part-11)
+
 <details>
 <summary><b>🌿 PART 1 — Git & GitHub — Version Control and Collaboration</b></summary>
 
-- [1.1 🧭 Git & GitHub Fundamentals](#11--git--github-fundamentals)
-- [1.2 📦 Git Repository & Working Areas](#12--git-repository--working-areas)
-- [1.3 🛠️ Basic Git Commands](#13--basic-git-commands)
-- [1.4 🌐 Git Remote & Remote Commands](#14--git-remote--remote-commands)
-- [1.5 🌿 Git Branching & HEAD](#15--git-branching--head)
-- [1.6 🔀 Branch Integration](#16--branch-integration)
-- [1.7 🤝 GitHub Collaboration](#17--github-collaboration)
-- [1.8 🚫 `.gitignore`](#18--gitignore)
-- [1.9 ↩️ Git History, Undoing Changes & Recovery](#19--git-history-undoing-changes--recovery)
-- [1.10 ⚡ Advanced Git Operations](#110--advanced-git-operations)
-- [1.11 🔐 GitHub Authentication](#111--github-authentication)
-- [1.12 🏷️ Git Tags](#112--git-tags)
-- [1.13 ☁️ Git in DevOps](#113--git-in-devops)
-- [1.14 🧪 Basic Git Practical](#114--basic-git-practical)
-- [1.15 🌍 Real-World Git Workflow](#115--real-world-git-workflow)
-- [1.16 ⭐ Advantages & Limitations](#116--advantages--limitations)
-- [1.17 ⚡ Quick Revision](#117--quick-revision)
-- [📋 Git Command Cheat Sheet](#-git-command-cheat-sheet)
-- [⭐ Final Memory](#-final-memory)
+- [⬆️ Open PART 1](#part-1)
+- [1.1 🧭 Git & GitHub Fundamentals](#sec-1-1)
+- [1.2 📦 Git Repository & Working Areas](#sec-1-2)
+- [1.3 🛠️ Basic Git Commands](#sec-1-3)
+- [1.4 🌐 Git Remote & Remote Commands](#sec-1-4)
+- [1.5 🌿 Git Branching & HEAD](#sec-1-5)
+- [1.6 🔀 Branch Integration](#sec-1-6)
+- [1.7 🤝 GitHub Collaboration](#sec-1-7)
+- [1.8 🚫 `.gitignore`](#sec-1-8)
+- [1.9 ↩️ Git History, Undoing Changes & Recovery](#sec-1-9)
+- [1.10 ⚡ Advanced Git Operations](#sec-1-10)
+- [1.11 🔐 GitHub Authentication](#sec-1-11)
+- [1.12 🏷️ Git Tags](#sec-1-12)
+- [1.13 ☁️ Git in DevOps](#sec-1-13)
+- [1.14 🧪 Basic Git Practical](#sec-1-14)
+- [1.15 🌍 Real-World Git Workflow](#sec-1-15)
+- [1.16 ⭐ Advantages & Limitations](#sec-1-16)
+- [1.17 ⚡ Quick Revision](#sec-1-17)
+- [1.18 📋 Git Command Cheat Sheet](#sec-1-18)
+- [1.19 ⭐ Final Memory](#sec-1-19)
 
 </details>
 
 <details>
 <summary><b>📦 PART 2 — Maven — Build and Dependency Management</b></summary>
 
-- [2.1 📦 What is Maven?](#21--what-is-maven)
-- [2.2 🤔 Why Do We Use Maven?](#22--why-do-we-use-maven)
-- [2.3 🧰 What Does Maven Provide?](#23--what-does-maven-provide)
-- [2.4 ⚙️ Installation and Setup](#24--installation-and-setup)
-- [2.5 📁 Standard Project Structure](#25--standard-project-structure)
-- [2.6 📄 pom.xml (Project Object Model)](#26--pomxml-project-object-model)
-- [2.7 🏷️ Maven Coordinates (GAV)](#27--maven-coordinates-gav)
-- [2.8 🔁 Build Lifecycle](#28--build-lifecycle)
-- [2.9 🧩 Plugins and Goals](#29--plugins-and-goals)
-- [2.10 📚 Dependencies and Scopes](#210--dependencies-and-scopes)
-- [2.11 🌐 Maven Repositories](#211--maven-repositories)
-- [2.12 🛠️ settings.xml](#212--settingsxml)
-- [2.13 💻 Common Maven Commands](#213--common-maven-commands)
-- [2.14 📦 Packaging Types](#214--packaging-types)
-- [2.15 🏗️ Multi-Module Projects](#215--multi-module-projects)
-- [2.16 🔗 Maven in CI/CD (Jenkins)](#216--maven-in-cicd-jenkins)
-- [2.17 🏗️ Real Example: Build and Store a Java App](#217--real-example-build-and-store-a-java-app)
-- [2.18 🧯 Troubleshooting](#218--troubleshooting)
-- [2.19 📌 Maven Quick Revision](#219--maven-quick-revision)
-- [2.20 🧠⚡ Maven One-Line Memory](#220--maven-one-line-memory)
-- [2.21 🗺️ Maven Learning Map](#221--maven-learning-map)
-- [2.22 ⭐ Maven Final Memory](#222--maven-final-memory)
+- [⬆️ Open PART 2](#part-2)
+- [2.1 📦 What is Maven?](#sec-2-1)
+- [2.2 🤔 Why Do We Use Maven?](#sec-2-2)
+- [2.3 🧰 What Does Maven Provide?](#sec-2-3)
+- [2.4 ⚙️ Installation and Setup](#sec-2-4)
+- [2.5 📁 Standard Project Structure](#sec-2-5)
+- [2.6 📄 pom.xml (Project Object Model)](#sec-2-6)
+- [2.7 🏷️ Maven Coordinates (GAV)](#sec-2-7)
+- [2.8 🔁 Build Lifecycle](#sec-2-8)
+- [2.9 🧩 Plugins and Goals](#sec-2-9)
+- [2.10 📚 Dependencies and Scopes](#sec-2-10)
+- [2.11 🌐 Maven Repositories](#sec-2-11)
+- [2.12 🛠️ settings.xml](#sec-2-12)
+- [2.13 💻 Common Maven Commands](#sec-2-13)
+- [2.14 📦 Packaging Types](#sec-2-14)
+- [2.15 🏗️ Multi-Module Projects](#sec-2-15)
+- [2.16 🔗 Maven in CI/CD (Jenkins)](#sec-2-16)
+- [2.17 🏗️ Real Example: Build and Store a Java App](#sec-2-17)
+- [2.18 🧯 Troubleshooting](#sec-2-18)
+- [2.19 📌 Maven Quick Revision](#sec-2-19)
+- [2.20 🧠⚡ Maven One-Line Memory](#sec-2-20)
+- [2.21 🗺️ Maven Learning Map](#sec-2-21)
+- [2.22 ⭐ Maven Final Memory](#sec-2-22)
 
 </details>
 
 <details>
 <summary><b>⚙️ PART 3 — Jenkins — CI/CD Automation</b></summary>
 
-- [3.1 ⚙️ Jenkins Fundamentals](#31--jenkins-fundamentals)
-- [3.2 ⚙️ CI/CD with Jenkins](#32--cicd-with-jenkins)
-- [3.3 🧱 Jenkins Architecture](#33--jenkins-architecture)
-- [3.4 ⚙️ Jenkins Installation & Setup](#34--jenkins-installation--setup)
-- [3.5 ⏱️ Jenkins UI & Jobs](#35--jenkins-ui--jobs)
-- [3.6 🧩 Jenkins Plugins](#36--jenkins-plugins)
-- [3.7 🐙 Jenkins + Git / GitHub](#37--jenkins--git--github)
-- [🐙 Jenkins + GitHub](#-jenkins--github)
-- [3.8 🔔 Jenkins Triggers](#38--jenkins-triggers)
-- [3.9 🔗 Jenkins Pipeline Fundamentals](#39--jenkins-pipeline-fundamentals)
-- [3.10 🔗 Declarative Pipeline](#310--declarative-pipeline)
-- [3.11 📝 Jenkinsfile Advanced Syntax](#311--jenkinsfile-advanced-syntax)
-- [3.12 ⚖️ Declarative vs Scripted Pipeline](#312--declarative-vs-scripted-pipeline)
-- [3.13 🔤 Jenkins Environment Variables](#313--jenkins-environment-variables)
-- [3.14 🔤 Jenkins Parameters](#314--jenkins-parameters)
-- [3.15 🔑 Jenkins Credentials](#315--jenkins-credentials)
-- [3.16 📦 Jenkins + Maven](#316--jenkins--maven)
-- [3.17 📦 Jenkins Artifacts](#317--jenkins-artifacts)
-- [3.18 🔗 Jenkins Pipeline from SCM](#318--jenkins-pipeline-from-scm)
-- [3.19 🔗 Multibranch Pipeline](#319--multibranch-pipeline)
-- [3.20 ⚙️ Jenkins Shared Libraries](#320--jenkins-shared-libraries)
-- [3.21 🔐 Jenkins Security](#321--jenkins-security)
-- [3.22 ⚙️ Jenkins Failure Handling](#322--jenkins-failure-handling)
-- [3.23 ⚙️ Jenkins Administration](#323--jenkins-administration)
-- [3.24 🧯 Jenkins Troubleshooting](#324--jenkins-troubleshooting)
-- [3.25 🔄 Complete Jenkins CI/CD Workflow](#325--complete-jenkins-cicd-workflow)
-- [3.26 🧪 Jenkins Practical Commands](#326--jenkins-practical-commands)
-- [3.27 📌 Quick Revision](#327--quick-revision)
+- [⬆️ Open PART 3](#part-3)
+- [3.1 ⚙️ Jenkins Fundamentals](#sec-3-1)
+- [3.2 ⚙️ CI/CD with Jenkins](#sec-3-2)
+- [3.3 🧱 Jenkins Architecture](#sec-3-3)
+- [3.4 ⚙️ Jenkins Installation & Setup](#sec-3-4)
+- [3.5 ⏱️ Jenkins UI & Jobs](#sec-3-5)
+- [3.6 🧩 Jenkins Plugins](#sec-3-6)
+- [3.7 🐙 Jenkins + Git / GitHub](#sec-3-7)
+- [3.8 🐙 Jenkins + GitHub](#sec-3-8)
+- [3.9 🔔 Jenkins Triggers](#sec-3-9)
+- [3.10 🔗 Jenkins Pipeline Fundamentals](#sec-3-10)
+- [3.11 🔗 Declarative Pipeline](#sec-3-11)
+- [3.12 📝 Jenkinsfile Advanced Syntax](#sec-3-12)
+- [3.13 ⚖️ Declarative vs Scripted Pipeline](#sec-3-13)
+- [3.14 🔤 Jenkins Environment Variables](#sec-3-14)
+- [3.15 🔤 Jenkins Parameters](#sec-3-15)
+- [3.16 🔑 Jenkins Credentials](#sec-3-16)
+- [3.17 📦 Jenkins + Maven](#sec-3-17)
+- [3.18 📦 Jenkins Artifacts](#sec-3-18)
+- [3.19 🔗 Jenkins Pipeline from SCM](#sec-3-19)
+- [3.20 🔗 Multibranch Pipeline](#sec-3-20)
+- [3.21 ⚙️ Jenkins Shared Libraries](#sec-3-21)
+- [3.22 🔐 Jenkins Security](#sec-3-22)
+- [3.23 ⚙️ Jenkins Failure Handling](#sec-3-23)
+- [3.24 ⚙️ Jenkins Administration](#sec-3-24)
+- [3.25 🧯 Jenkins Troubleshooting](#sec-3-25)
+- [3.26 🔄 Complete Jenkins CI/CD Workflow](#sec-3-26)
+- [3.27 🧪 Jenkins Practical Commands](#sec-3-27)
+- [3.28 📌 Quick Revision](#sec-3-28)
 
 </details>
 
 <details>
 <summary><b>🔍 PART 4 — SonarQube — Code Quality and Security</b></summary>
 
-- [4.1 🔍 What is SonarQube?](#41--what-is-sonarqube)
-- [4.2 🤔 Why Do We Use SonarQube?](#42--why-do-we-use-sonarqube)
-- [4.3 🧰 What Does SonarQube Provide?](#43--what-does-sonarqube-provide)
-- [4.4 🧱 SonarQube Architecture](#44--sonarqube-architecture)
-- [4.5 ⚙️ Installation (Docker Method)](#45--installation-docker-method)
-- [4.6 📁 Projects, Tokens and Keys](#46--projects-tokens-and-keys)
-- [4.7 🔬 Sonar Scanner](#47--sonar-scanner)
-- [4.8 📊 Issue Types and Severity](#48--issue-types-and-severity)
-- [4.9 🚦 Quality Gate](#49--quality-gate)
-- [4.10 📏 Quality Profiles and Rules](#410--quality-profiles-and-rules)
-- [4.11 🆕 New Code vs Overall Code](#411--new-code-vs-overall-code)
-- [4.12 🔗 SonarQube with Jenkins](#412--sonarqube-with-jenkins)
-- [4.13 🏗️ Real Example: Quality Check Before Deploy](#413--real-example-quality-check-before-deploy)
-- [4.14 🧯 Troubleshooting](#414--troubleshooting)
-- [4.15 📌 SonarQube Quick Revision](#415--sonarqube-quick-revision)
-- [4.16 🧠⚡ SonarQube One-Line Memory](#416--sonarqube-one-line-memory)
-- [4.17 🗺️ SonarQube Learning Map](#417--sonarqube-learning-map)
-- [4.18 ⭐ SonarQube Final Memory](#418--sonarqube-final-memory)
+- [⬆️ Open PART 4](#part-4)
+- [4.1 🔍 What is SonarQube?](#sec-4-1)
+- [4.2 🤔 Why Do We Use SonarQube?](#sec-4-2)
+- [4.3 🧰 What Does SonarQube Provide?](#sec-4-3)
+- [4.4 🧱 SonarQube Architecture](#sec-4-4)
+- [4.5 ⚙️ Installation (Docker Method)](#sec-4-5)
+- [4.6 📁 Projects, Tokens and Keys](#sec-4-6)
+- [4.7 🔬 Sonar Scanner](#sec-4-7)
+- [4.8 📊 Issue Types and Severity](#sec-4-8)
+- [4.9 🚦 Quality Gate](#sec-4-9)
+- [4.10 📏 Quality Profiles and Rules](#sec-4-10)
+- [4.11 🆕 New Code vs Overall Code](#sec-4-11)
+- [4.12 🔗 SonarQube with Jenkins](#sec-4-12)
+- [4.13 🏗️ Real Example: Quality Check Before Deploy](#sec-4-13)
+- [4.14 🧯 Troubleshooting](#sec-4-14)
+- [4.15 📌 SonarQube Quick Revision](#sec-4-15)
+- [4.16 🧠⚡ SonarQube One-Line Memory](#sec-4-16)
+- [4.17 🗺️ SonarQube Learning Map](#sec-4-17)
+- [4.18 ⭐ SonarQube Final Memory](#sec-4-18)
 
 </details>
 
 <details>
 <summary><b>🗄️ PART 5 — Nexus Repository — Artifact Repository Manager</b></summary>
 
-- [5.1 🗄️ What is Nexus Repository?](#51--what-is-nexus-repository)
-- [5.2 🤔 Why Do We Use Nexus?](#52--why-do-we-use-nexus)
-- [5.3 🧰 What Does Nexus Provide?](#53--what-does-nexus-provide)
-- [5.4 🧱 Repository Types](#54--repository-types)
-- [5.5 🧬 Repository Formats](#55--repository-formats)
-- [5.6 🔁 Release vs Snapshot](#56--release-vs-snapshot)
-- [5.7 ⚙️ Installation (Docker Method)](#57--installation-docker-method)
-- [5.8 👥 Users, Roles and Privileges](#58--users-roles-and-privileges)
-- [5.9 📤 Uploading Artifacts with Maven](#59--uploading-artifacts-with-maven)
-- [5.10 📥 Downloading Dependencies from Nexus](#510--downloading-dependencies-from-nexus)
-- [5.11 🐳 Docker Registry in Nexus](#511--docker-registry-in-nexus)
-- [5.12 🧹 Cleanup Policies and Storage](#512--cleanup-policies-and-storage)
-- [5.13 🔗 Nexus in CI/CD](#513--nexus-in-cicd)
-- [5.14 🏗️ Real Example: Store and Reuse a Build](#514--real-example-store-and-reuse-a-build)
-- [5.15 🧯 Troubleshooting](#515--troubleshooting)
-- [5.16 📌 Nexus Quick Revision](#516--nexus-quick-revision)
-- [5.17 🧠⚡ Nexus One-Line Memory](#517--nexus-one-line-memory)
-- [5.18 🗺️ Nexus Learning Map](#518--nexus-learning-map)
-- [5.19 ⭐ Nexus Final Memory](#519--nexus-final-memory)
+- [⬆️ Open PART 5](#part-5)
+- [5.1 🗄️ What is Nexus Repository?](#sec-5-1)
+- [5.2 🤔 Why Do We Use Nexus?](#sec-5-2)
+- [5.3 🧰 What Does Nexus Provide?](#sec-5-3)
+- [5.4 🧱 Repository Types](#sec-5-4)
+- [5.5 🧬 Repository Formats](#sec-5-5)
+- [5.6 🔁 Release vs Snapshot](#sec-5-6)
+- [5.7 ⚙️ Installation (Docker Method)](#sec-5-7)
+- [5.8 👥 Users, Roles and Privileges](#sec-5-8)
+- [5.9 📤 Uploading Artifacts with Maven](#sec-5-9)
+- [5.10 📥 Downloading Dependencies from Nexus](#sec-5-10)
+- [5.11 🐳 Docker Registry in Nexus](#sec-5-11)
+- [5.12 🧹 Cleanup Policies and Storage](#sec-5-12)
+- [5.13 🔗 Nexus in CI/CD](#sec-5-13)
+- [5.14 🏗️ Real Example: Store and Reuse a Build](#sec-5-14)
+- [5.15 🧯 Troubleshooting](#sec-5-15)
+- [5.16 📌 Nexus Quick Revision](#sec-5-16)
+- [5.17 🧠⚡ Nexus One-Line Memory](#sec-5-17)
+- [5.18 🗺️ Nexus Learning Map](#sec-5-18)
+- [5.19 ⭐ Nexus Final Memory](#sec-5-19)
 
 </details>
 
 <details>
 <summary><b>🐳 PART 6 — Docker — Containers</b></summary>
 
-- [6.1 📖 What is Docker?](#61--what-is-docker)
-- [6.2 🤔 Why Do We Use Docker?](#62--why-do-we-use-docker)
-- [6.3 ⚙️ What Does Docker Provide?](#63--what-does-docker-provide)
-- [6.4 ⚙️ What Does Docker Do?](#64--what-does-docker-do)
-- [6.5 📖 What is a Container?](#65--what-is-a-container)
-- [6.6 📖 What is a Docker Image?](#66--what-is-a-docker-image)
-- [6.7 ⚖️ Image vs Container](#67--image-vs-container)
-- [6.8 📖 What is Dockerfile?](#68--what-is-dockerfile)
-- [6.9 🐳 Docker Engine](#69--docker-engine)
-- [6.10 🧱 Docker Architecture](#610--docker-architecture)
-- [6.11 🐳 Docker Client / Docker CLI](#611--docker-client--docker-cli)
-- [6.12 🗄️ Docker Registry](#612--docker-registry)
-- [6.13 🐳 Docker Hub](#613--docker-hub)
-- [6.14 💾 Docker Volume](#614--docker-volume)
-- [6.15 🌐 Docker Network](#615--docker-network)
-- [6.16 🧩 Docker Compose](#616--docker-compose)
-- [6.17 🐳 Docker in DevOps](#617--docker-in-devops)
-- [6.18 🐳 Docker + Jenkins](#618--docker--jenkins)
-- [6.19 🐳 Docker + Kubernetes](#619--docker--kubernetes)
-- [6.20 🐳 Docker + AWS](#620--docker--aws)
-- [6.21 🔁 Docker Image Lifecycle](#621--docker-image-lifecycle)
-- [6.22 💻 Important Docker Commands](#622--important-docker-commands)
-- [6.23 💻 Important Dockerfile Example](#623--important-dockerfile-example)
-- [6.24 🧪 Basic Docker Practical](#624--basic-docker-practical)
-- [6.25 🌍 Real-World Example](#625--real-world-example)
-- [6.26 ⭐ Advantages of Docker](#626--advantages-of-docker)
-- [6.27 ⭐ Disadvantages of Docker](#627--disadvantages-of-docker)
-- [6.28 ⚖️ Docker vs Virtual Machine](#628--docker-vs-virtual-machine)
-- [6.29 ⚖️ Dockerfile vs Image vs Container](#629--dockerfile-vs-image-vs-container)
-- [6.30 ⚖️ Docker vs Kubernetes](#630--docker-vs-kubernetes)
-- [6.31 📌 Quick Revision](#631--quick-revision)
-- [6.32 🐳 Docker in DevOps Ecosystem](#632--docker-in-devops-ecosystem)
-- [6.33 📌 Docker Quick Revision & Cheat Sheet](#633--docker-quick-revision--cheat-sheet)
-- [6.34 🧠 Super Memory Map](#634--super-memory-map)
-- [🏆 Docker Super Memory](#-docker-super-memory)
+- [⬆️ Open PART 6](#part-6)
+- [6.1 📖 What is Docker?](#sec-6-1)
+- [6.2 🤔 Why Do We Use Docker?](#sec-6-2)
+- [6.3 ⚙️ What Does Docker Provide?](#sec-6-3)
+- [6.4 ⚙️ What Does Docker Do?](#sec-6-4)
+- [6.5 📖 What is a Container?](#sec-6-5)
+- [6.6 📖 What is a Docker Image?](#sec-6-6)
+- [6.7 ⚖️ Image vs Container](#sec-6-7)
+- [6.8 📖 What is Dockerfile?](#sec-6-8)
+- [6.9 🐳 Docker Engine](#sec-6-9)
+- [6.10 🧱 Docker Architecture](#sec-6-10)
+- [6.11 🐳 Docker Client / Docker CLI](#sec-6-11)
+- [6.12 🗄️ Docker Registry](#sec-6-12)
+- [6.13 🐳 Docker Hub](#sec-6-13)
+- [6.14 💾 Docker Volume](#sec-6-14)
+- [6.15 🌐 Docker Network](#sec-6-15)
+- [6.16 🧩 Docker Compose](#sec-6-16)
+- [6.17 🐳 Docker in DevOps](#sec-6-17)
+- [6.18 🐳 Docker + Jenkins](#sec-6-18)
+- [6.19 🐳 Docker + Kubernetes](#sec-6-19)
+- [6.20 🐳 Docker + AWS](#sec-6-20)
+- [6.21 🔁 Docker Image Lifecycle](#sec-6-21)
+- [6.22 💻 Important Docker Commands](#sec-6-22)
+- [6.23 💻 Important Dockerfile Example](#sec-6-23)
+- [6.24 🧪 Basic Docker Practical](#sec-6-24)
+- [6.25 🌍 Real-World Example](#sec-6-25)
+- [6.26 ⭐ Advantages of Docker](#sec-6-26)
+- [6.27 ⭐ Disadvantages of Docker](#sec-6-27)
+- [6.28 ⚖️ Docker vs Virtual Machine](#sec-6-28)
+- [6.29 ⚖️ Dockerfile vs Image vs Container](#sec-6-29)
+- [6.30 ⚖️ Docker vs Kubernetes](#sec-6-30)
+- [6.31 📌 Quick Revision](#sec-6-31)
+- [6.32 🐳 Docker in DevOps Ecosystem](#sec-6-32)
+- [6.33 📌 Docker Quick Revision & Cheat Sheet](#sec-6-33)
+- [6.34 🧠 Super Memory Map](#sec-6-34)
+- [6.35 🏆 Docker Super Memory](#sec-6-35)
 
 </details>
 
 <details>
 <summary><b>☸️ PART 7 — Kubernetes — Container Orchestration</b></summary>
 
-- [7.1 ☸️ Kubernetes Fundamentals](#71--kubernetes-fundamentals)
-- [7.2 🧱 Kubernetes Architecture](#72--kubernetes-architecture)
-- [7.3 ☸️ Kubernetes Objects and Workloads](#73--kubernetes-objects-and-workloads)
-- [7.4 🌐 Kubernetes Networking](#74--kubernetes-networking)
-- [7.5 💾 Kubernetes Storage](#75--kubernetes-storage)
-- [7.6 🔧 Configuration and Security](#76--configuration-and-security)
-- [7.7 ❤️ Health Checks and Probes](#77--health-checks-and-probes)
-- [7.8 📅 Scheduling and Scaling](#78--scheduling-and-scaling)
-- [7.9 🧪 Practical kubectl Commands](#79--practical-kubectl-commands)
-- [7.10 🧪 Complete Practical: Deploy an Application](#710--complete-practical-deploy-an-application)
-- [7.11 🧯 Troubleshooting](#711--troubleshooting)
-- [7.12 ⚖️ Important Comparisons](#712--important-comparisons)
-- [7.13 ⚡ Final Revision: How Everything Connects](#713--final-revision-how-everything-connects)
+- [⬆️ Open PART 7](#part-7)
+- [7.1 ☸️ Kubernetes Fundamentals](#sec-7-1)
+- [7.2 🧱 Kubernetes Architecture](#sec-7-2)
+- [7.3 ☸️ Kubernetes Objects and Workloads](#sec-7-3)
+- [7.4 🌐 Kubernetes Networking](#sec-7-4)
+- [7.5 💾 Kubernetes Storage](#sec-7-5)
+- [7.6 🔧 Configuration and Security](#sec-7-6)
+- [7.7 ❤️ Health Checks and Probes](#sec-7-7)
+- [7.8 📅 Scheduling and Scaling](#sec-7-8)
+- [7.9 🧪 Practical kubectl Commands](#sec-7-9)
+- [7.10 🧪 Complete Practical: Deploy an Application](#sec-7-10)
+- [7.11 🧯 Troubleshooting](#sec-7-11)
+- [7.12 ⚖️ Important Comparisons](#sec-7-12)
+- [7.13 ⚡ Final Revision: How Everything Connects](#sec-7-13)
 
 </details>
 
 <details>
 <summary><b>🏗️ PART 8 — Terraform — Infrastructure as Code</b></summary>
 
-- [8.1 📖 What is Terraform?](#81--what-is-terraform)
-- [8.2 🤔 Why Do We Use Terraform?](#82--why-do-we-use-terraform)
-- [8.3 📖 What is Infrastructure as Code (IaC)?](#83--what-is-infrastructure-as-code-iac)
-- [8.4 ⚙️ What Does Terraform Do?](#84--what-does-terraform-do)
-- [8.5 🏗️ How Terraform Works](#85--how-terraform-works)
-- [8.6 📖 What is HCL?](#86--what-is-hcl)
-- [8.7 🔧 Terraform Configuration Files](#87--terraform-configuration-files)
-- [8.8 🧰 Terraform Provider](#88--terraform-provider)
-- [8.9 🧱 Terraform Resource](#89--terraform-resource)
-- [8.10 🔤 Terraform Variable](#810--terraform-variable)
-- [8.11 📤 Terraform Output](#811--terraform-output)
-- [8.12 📒 Terraform State](#812--terraform-state)
-- [8.13 🌐 Terraform Remote State](#813--terraform-remote-state)
-- [8.14 🗄️ Terraform Backend](#814--terraform-backend)
-- [8.15 📒 State Locking](#815--state-locking)
-- [8.16 💻 Terraform State Commands](#816--terraform-state-commands)
-- [8.17 🔌 Terraform Data Source](#817--terraform-data-source)
-- [8.18 🧱 Terraform Module](#818--terraform-module)
-- [8.19 🗄️ Terraform Registry](#819--terraform-registry)
-- [8.20 🏗️ Terraform Functions](#820--terraform-functions)
-- [8.21 🔀 Conditional Expressions](#821--conditional-expressions)
-- [8.22 🏗️ Terraform count](#822--terraform-count)
-- [8.23 🏗️ Terraform for_each](#823--terraform-for_each)
-- [8.24 🏗️ Terraform Dependency](#824--terraform-dependency)
-- [8.25 📌 depends_on](#825--depends_on)
-- [8.26 🏗️ Terraform Idempotency](#826--terraform-idempotency)
-- [8.27 🏗️ Terraform Drift](#827--terraform-drift)
-- [8.28 🏗️ Terraform Locals](#828--terraform-locals)
-- [8.29 🔁 Terraform Lifecycle Rules](#829--terraform-lifecycle-rules)
-- [8.30 🏗️ Terraform Dynamic Block](#830--terraform-dynamic-block)
-- [8.31 🏗️ Terraform Workspace](#831--terraform-workspace)
-- [8.32 🏗️ Terraform Import](#832--terraform-import)
-- [8.33 🏗️ Terraform Provisioner](#833--terraform-provisioner)
-- [8.34 🏗️ Terraform with AWS](#834--terraform-with-aws)
-- [8.35 🐙 Terraform with Git/GitHub](#835--terraform-with-gitgithub)
-- [8.36 🏗️ Terraform with Jenkins](#836--terraform-with-jenkins)
-- [8.37 🐳 Terraform with Docker](#837--terraform-with-docker)
-- [8.38 ☸️ Terraform with Kubernetes](#838--terraform-with-kubernetes)
-- [8.39 💻 Important Terraform Commands](#839--important-terraform-commands)
-- [8.40 🧪 Basic Terraform Practical — Create EC2](#840--basic-terraform-practical--create-ec2)
-- [8.41 🌍 Real-World DevOps Example](#841--real-world-devops-example)
-- [8.42 ⚖️ Terraform vs AWS Console](#842--terraform-vs-aws-console)
-- [8.43 ⚖️ Terraform vs Ansible](#843--terraform-vs-ansible)
-- [8.44 ⚖️ Terraform vs Jenkins](#844--terraform-vs-jenkins)
-- [8.45 ⚖️ Terraform vs CloudFormation](#845--terraform-vs-cloudformation)
-- [8.46 📌 Quick Revision](#846--quick-revision)
-- [⚡ Terraform Core Workflow](#-terraform-core-workflow)
-- [📌 Final Revision](#-final-revision)
+- [⬆️ Open PART 8](#part-8)
+- [8.1 📖 What is Terraform?](#sec-8-1)
+- [8.2 🤔 Why Do We Use Terraform?](#sec-8-2)
+- [8.3 📖 What is Infrastructure as Code (IaC)?](#sec-8-3)
+- [8.4 ⚙️ What Does Terraform Do?](#sec-8-4)
+- [8.5 🏗️ How Terraform Works](#sec-8-5)
+- [8.6 📖 What is HCL?](#sec-8-6)
+- [8.7 🔧 Terraform Configuration Files](#sec-8-7)
+- [8.8 🧰 Terraform Provider](#sec-8-8)
+- [8.9 🧱 Terraform Resource](#sec-8-9)
+- [8.10 🔤 Terraform Variable](#sec-8-10)
+- [8.11 📤 Terraform Output](#sec-8-11)
+- [8.12 📒 Terraform State](#sec-8-12)
+- [8.13 🌐 Terraform Remote State](#sec-8-13)
+- [8.14 🗄️ Terraform Backend](#sec-8-14)
+- [8.15 📒 State Locking](#sec-8-15)
+- [8.16 💻 Terraform State Commands](#sec-8-16)
+- [8.17 🔌 Terraform Data Source](#sec-8-17)
+- [8.18 🧱 Terraform Module](#sec-8-18)
+- [8.19 🗄️ Terraform Registry](#sec-8-19)
+- [8.20 🏗️ Terraform Functions](#sec-8-20)
+- [8.21 🔀 Conditional Expressions](#sec-8-21)
+- [8.22 🏗️ Terraform count](#sec-8-22)
+- [8.23 🏗️ Terraform for_each](#sec-8-23)
+- [8.24 🏗️ Terraform Dependency](#sec-8-24)
+- [8.25 📌 depends_on](#sec-8-25)
+- [8.26 🏗️ Terraform Idempotency](#sec-8-26)
+- [8.27 🏗️ Terraform Drift](#sec-8-27)
+- [8.28 🏗️ Terraform Locals](#sec-8-28)
+- [8.29 🔁 Terraform Lifecycle Rules](#sec-8-29)
+- [8.30 🏗️ Terraform Dynamic Block](#sec-8-30)
+- [8.31 🏗️ Terraform Workspace](#sec-8-31)
+- [8.32 🏗️ Terraform Import](#sec-8-32)
+- [8.33 🏗️ Terraform Provisioner](#sec-8-33)
+- [8.34 🏗️ Terraform with AWS](#sec-8-34)
+- [8.35 🐙 Terraform with Git/GitHub](#sec-8-35)
+- [8.36 🏗️ Terraform with Jenkins](#sec-8-36)
+- [8.37 🐳 Terraform with Docker](#sec-8-37)
+- [8.38 ☸️ Terraform with Kubernetes](#sec-8-38)
+- [8.39 💻 Important Terraform Commands](#sec-8-39)
+- [8.40 🧪 Basic Terraform Practical — Create EC2](#sec-8-40)
+- [8.41 🌍 Real-World DevOps Example](#sec-8-41)
+- [8.42 ⚖️ Terraform vs AWS Console](#sec-8-42)
+- [8.43 ⚖️ Terraform vs Ansible](#sec-8-43)
+- [8.44 ⚖️ Terraform vs Jenkins](#sec-8-44)
+- [8.45 ⚖️ Terraform vs CloudFormation](#sec-8-45)
+- [8.46 📌 Quick Revision](#sec-8-46)
+- [8.47 ⚡ Terraform Core Workflow](#sec-8-47)
+- [8.48 📌 Final Revision](#sec-8-48)
 
 </details>
 
 <details>
 <summary><b>🅰️ PART 9 — Ansible — Configuration Management</b></summary>
 
-- [9.1 🅰️ What is Ansible?](#91--what-is-ansible)
-- [9.2 🤔 Why Do We Use Ansible?](#92--why-do-we-use-ansible)
-- [9.3 🧰 What Does Ansible Provide?](#93--what-does-ansible-provide)
-- [9.4 🧱 Ansible Architecture](#94--ansible-architecture)
-- [9.5 ⚙️ Installation and First Test](#95--installation-and-first-test)
-- [9.6 📋 Inventory](#96--inventory)
-- [9.7 💻 Ad-Hoc Commands](#97--ad-hoc-commands)
-- [9.8 📜 Playbook](#98--playbook)
-- [9.9 🧩 Common Modules](#99--common-modules)
-- [9.10 🔁 Idempotency](#910--idempotency)
-- [9.11 🔤 Variables, Facts and Conditions](#911--variables-facts-and-conditions)
-- [9.12 🔔 Handlers](#912--handlers)
-- [9.13 📄 Templates (Jinja2)](#913--templates-jinja2)
-- [9.14 🧱 Roles](#914--roles)
-- [9.15 🔐 Ansible Vault](#915--ansible-vault)
-- [9.16 🔗 Ansible in CI/CD and DevOps](#916--ansible-in-cicd-and-devops)
-- [9.17 ⚖️ Ansible vs Terraform](#917--ansible-vs-terraform)
-- [9.18 🏗️ Real Example: Deploy a Web App on 3 Servers](#918--real-example-deploy-a-web-app-on-3-servers)
-- [9.19 🧯 Troubleshooting](#919--troubleshooting)
-- [9.20 📌 Ansible Quick Revision](#920--ansible-quick-revision)
-- [9.21 🧠⚡ Ansible One-Line Memory](#921--ansible-one-line-memory)
-- [9.22 🗺️ Ansible Learning Map](#922--ansible-learning-map)
-- [9.23 ⭐ Ansible Final Memory](#923--ansible-final-memory)
+- [⬆️ Open PART 9](#part-9)
+- [9.1 🅰️ What is Ansible?](#sec-9-1)
+- [9.2 🤔 Why Do We Use Ansible?](#sec-9-2)
+- [9.3 🧰 What Does Ansible Provide?](#sec-9-3)
+- [9.4 🧱 Ansible Architecture](#sec-9-4)
+- [9.5 ⚙️ Installation and First Test](#sec-9-5)
+- [9.6 📋 Inventory](#sec-9-6)
+- [9.7 💻 Ad-Hoc Commands](#sec-9-7)
+- [9.8 📜 Playbook](#sec-9-8)
+- [9.9 🧩 Common Modules](#sec-9-9)
+- [9.10 🔁 Idempotency](#sec-9-10)
+- [9.11 🔤 Variables, Facts and Conditions](#sec-9-11)
+- [9.12 🔔 Handlers](#sec-9-12)
+- [9.13 📄 Templates (Jinja2)](#sec-9-13)
+- [9.14 🧱 Roles](#sec-9-14)
+- [9.15 🔐 Ansible Vault](#sec-9-15)
+- [9.16 🔗 Ansible in CI/CD and DevOps](#sec-9-16)
+- [9.17 ⚖️ Ansible vs Terraform](#sec-9-17)
+- [9.18 🏗️ Real Example: Deploy a Web App on 3 Servers](#sec-9-18)
+- [9.19 🧯 Troubleshooting](#sec-9-19)
+- [9.20 📌 Ansible Quick Revision](#sec-9-20)
+- [9.21 🧠⚡ Ansible One-Line Memory](#sec-9-21)
+- [9.22 🗺️ Ansible Learning Map](#sec-9-22)
+- [9.23 ⭐ Ansible Final Memory](#sec-9-23)
 
 </details>
 
 <details>
 <summary><b>🔥 PART 10 — Prometheus — Monitoring and Alerting</b></summary>
 
-- [10.1 🔥 What is Prometheus?](#101--what-is-prometheus)
-- [10.2 🤔 Why Do We Use Prometheus?](#102--why-do-we-use-prometheus)
-- [10.3 🧰 What Does Prometheus Provide?](#103--what-does-prometheus-provide)
-- [10.4 🧱 Prometheus Architecture](#104--prometheus-architecture)
-- [10.5 📊 Metric Types](#105--metric-types)
-- [10.6 ⚙️ Installation and Configuration](#106--installation-and-configuration)
-- [10.7 🔌 Exporters](#107--exporters)
-- [10.8 🔎 PromQL Basics](#108--promql-basics)
-- [10.9 🚨 Alerting](#109--alerting)
-- [10.10 ☸️ Prometheus in Kubernetes](#1010--prometheus-in-kubernetes)
-- [10.11 💾 Storage and Retention](#1011--storage-and-retention)
-- [10.12 ⚖️ Pull vs Push Model](#1012--pull-vs-push-model)
-- [10.13 🔗 Prometheus in DevOps](#1013--prometheus-in-devops)
-- [10.14 🏗️ Real Example: Monitor 2 Web Servers](#1014--real-example-monitor-2-web-servers)
-- [10.15 🧯 Troubleshooting](#1015--troubleshooting)
-- [10.16 📌 Prometheus Quick Revision](#1016--prometheus-quick-revision)
-- [10.17 🧠⚡ Prometheus One-Line Memory](#1017--prometheus-one-line-memory)
-- [10.18 🗺️ Prometheus Learning Map](#1018--prometheus-learning-map)
-- [10.19 ⭐ Prometheus Final Memory](#1019--prometheus-final-memory)
+- [⬆️ Open PART 10](#part-10)
+- [10.1 🔥 What is Prometheus?](#sec-10-1)
+- [10.2 🤔 Why Do We Use Prometheus?](#sec-10-2)
+- [10.3 🧰 What Does Prometheus Provide?](#sec-10-3)
+- [10.4 🧱 Prometheus Architecture](#sec-10-4)
+- [10.5 📊 Metric Types](#sec-10-5)
+- [10.6 ⚙️ Installation and Configuration](#sec-10-6)
+- [10.7 🔌 Exporters](#sec-10-7)
+- [10.8 🔎 PromQL Basics](#sec-10-8)
+- [10.9 🚨 Alerting](#sec-10-9)
+- [10.10 ☸️ Prometheus in Kubernetes](#sec-10-10)
+- [10.11 💾 Storage and Retention](#sec-10-11)
+- [10.12 ⚖️ Pull vs Push Model](#sec-10-12)
+- [10.13 🔗 Prometheus in DevOps](#sec-10-13)
+- [10.14 🏗️ Real Example: Monitor 2 Web Servers](#sec-10-14)
+- [10.15 🧯 Troubleshooting](#sec-10-15)
+- [10.16 📌 Prometheus Quick Revision](#sec-10-16)
+- [10.17 🧠⚡ Prometheus One-Line Memory](#sec-10-17)
+- [10.18 🗺️ Prometheus Learning Map](#sec-10-18)
+- [10.19 ⭐ Prometheus Final Memory](#sec-10-19)
 
 </details>
 
 <details>
 <summary><b>📊 PART 11 — Grafana — Dashboards and Visualization</b></summary>
 
-- [11.1 📊 What is Grafana?](#111--what-is-grafana)
-- [11.2 🤔 Why Do We Use Grafana?](#112--why-do-we-use-grafana)
-- [11.3 🧰 What Does Grafana Provide?](#113--what-does-grafana-provide)
-- [11.4 🧱 Grafana Architecture](#114--grafana-architecture)
-- [11.5 ⚙️ Installation](#115--installation)
-- [11.6 🔌 Data Sources](#116--data-sources)
-- [11.7 🧩 Dashboards and Panels](#117--dashboards-and-panels)
-- [11.8 🔁 Variables and Templating](#118--variables-and-templating)
-- [11.9 📥 Importing Ready-Made Dashboards](#119--importing-ready-made-dashboards)
-- [11.10 🚨 Grafana Alerting](#1110--grafana-alerting)
-- [11.11 👥 Users, Teams and Permissions](#1111--users-teams-and-permissions)
-- [11.12 🧾 Provisioning (Config as Code)](#1112--provisioning-config-as-code)
-- [11.13 🔗 Grafana in DevOps](#1113--grafana-in-devops)
-- [11.14 ☸️ Grafana in Kubernetes](#1114--grafana-in-kubernetes)
-- [11.15 🏗️ Real Example: Server Monitoring Dashboard](#1115--real-example-server-monitoring-dashboard)
-- [11.16 🧯 Troubleshooting](#1116--troubleshooting)
-- [11.17 📌 Grafana Quick Revision](#1117--grafana-quick-revision)
-- [11.18 🧠⚡ Grafana One-Line Memory](#1118--grafana-one-line-memory)
-- [11.19 🗺️ Grafana Learning Map](#1119--grafana-learning-map)
-- [11.20 ⭐ Grafana Final Memory](#1120--grafana-final-memory)
+- [⬆️ Open PART 11](#part-11)
+- [11.1 📊 What is Grafana?](#sec-11-1)
+- [11.2 🤔 Why Do We Use Grafana?](#sec-11-2)
+- [11.3 🧰 What Does Grafana Provide?](#sec-11-3)
+- [11.4 🧱 Grafana Architecture](#sec-11-4)
+- [11.5 ⚙️ Installation](#sec-11-5)
+- [11.6 🔌 Data Sources](#sec-11-6)
+- [11.7 🧩 Dashboards and Panels](#sec-11-7)
+- [11.8 🔁 Variables and Templating](#sec-11-8)
+- [11.9 📥 Importing Ready-Made Dashboards](#sec-11-9)
+- [11.10 🚨 Grafana Alerting](#sec-11-10)
+- [11.11 👥 Users, Teams and Permissions](#sec-11-11)
+- [11.12 🧾 Provisioning (Config as Code)](#sec-11-12)
+- [11.13 🔗 Grafana in DevOps](#sec-11-13)
+- [11.14 ☸️ Grafana in Kubernetes](#sec-11-14)
+- [11.15 🏗️ Real Example: Server Monitoring Dashboard](#sec-11-15)
+- [11.16 🧯 Troubleshooting](#sec-11-16)
+- [11.17 📌 Grafana Quick Revision](#sec-11-17)
+- [11.18 🧠⚡ Grafana One-Line Memory](#sec-11-18)
+- [11.19 🗺️ Grafana Learning Map](#sec-11-19)
+- [11.20 ⭐ Grafana Final Memory](#sec-11-20)
 
 </details>
 
 ---
 
+<a name="part-1"></a>
 # 🌿 PART 1 — Git & GitHub — Version Control and Collaboration
 
 > **Git tracks code changes. GitHub shares and manages the code with the team.**
-<a name="topic-1"></a>
 
 ---
 
+<a name="sec-1-1"></a>
 ## 1.1 🧭 Git & GitHub Fundamentals
-
 
 ### 📖 What is Git?
 
@@ -531,7 +544,6 @@ If the payment feature causes a problem, Git helps you inspect the previous vers
 
 **Git = Version Control**
 
-
 ---
 
 ### 📖 What is GitHub?
@@ -585,7 +597,6 @@ Online Platform
 
 ```
 
-
 ---
 
 ### 💻 Git vs GitHub
@@ -614,8 +625,8 @@ Store + Share + Collaborate
 
 ---
 
+<a name="sec-1-2"></a>
 ## 1.2 📦 Git Repository & Working Areas
-
 
 ### 📖 What is a Git Repository?
 
@@ -896,12 +907,8 @@ Local Repository
 
 ---
 
-<a name="topic-3"></a>
-
----
-
+<a name="sec-1-3"></a>
 ## 1.3 🛠️ Basic Git Commands
-
 
 ### 💻 `git status`
 
@@ -950,7 +957,6 @@ Before running other Git commands, `git status` helps us understand the current 
 #### 💡 Simple Meaning
 
 **`git status` = Check what is happening in my repository**
-
 
 ---
 
@@ -1033,7 +1039,6 @@ It only prepares selected changes for the next commit.
 
 **`git add` = Prepare changes for commit**
 
-
 ---
 
 ### 💻 `git commit`
@@ -1081,7 +1086,6 @@ We can later inspect these commits using `git log`.
 #### 💡 Simple Meaning
 
 **Commit = Save a version in Git history**
-
 
 ---
 
@@ -1155,12 +1159,8 @@ It helps us review our changes before adding them to the staging area.
 
 ---
 
-<a name="topic-4"></a>
-
----
-
+<a name="sec-1-4"></a>
 ## 1.4 🌐 Git Remote & Remote Commands
-
 
 ### 📖 What is Git Remote?
 
@@ -1289,7 +1289,6 @@ Now you have the project on your computer.
 
 **Clone = Copy a remote repository to your computer**
 
-
 ---
 
 ### 💻 `git push`
@@ -1328,7 +1327,6 @@ Send local commits to remote
 #### 💡 Simple Meaning
 
 **Push = Send local commits to remote**
-
 
 ---
 
@@ -1439,12 +1437,8 @@ Integrate
 
 ---
 
-<a name="topic-5"></a>
-
----
-
+<a name="sec-1-5"></a>
 ## 1.5 🌿 Git Branching & HEAD
-
 
 ### 📖 What is a Git Branch?
 
@@ -1534,7 +1528,6 @@ feature branch
 → New Work
 
 ```
-
 
 ---
 
@@ -1677,12 +1670,8 @@ HEAD → Current Location
 
 ---
 
-<a name="topic-6"></a>
-
----
-
+<a name="sec-1-6"></a>
 ## 1.6 🔀 Branch Integration
-
 
 ### 💻 Git Merge
 
@@ -1822,7 +1811,6 @@ Then we stage the resolved file and complete the merge.
 
 **Merge Conflict = Git cannot decide which change to keep**
 
-
 ---
 
 ### 💻 Git Rebase
@@ -1874,7 +1862,6 @@ Rebase can **rewrite commit history**.
 
 Because of this, it should be used carefully on branches that are already shared with other developers.
 
-
 ---
 
 ### 📊 Merge vs Rebase
@@ -1894,12 +1881,8 @@ Because of this, it should be used carefully on branches that are already shared
 
 ---
 
-<a name="topic-7"></a>
-
----
-
+<a name="sec-1-7"></a>
 ## 1.7 🤝 GitHub Collaboration
-
 
 ### 🐙 GitHub Repository
 
@@ -2037,7 +2020,6 @@ Merge
 
 **Pull Request = Request to merge reviewed changes**
 
-
 ---
 
 ### 🐙 GitHub Issues
@@ -2117,12 +2099,8 @@ GitHub → Your Computer
 
 ---
 
-<a name="topic-8"></a>
-
----
-
+<a name="sec-1-8"></a>
 ## 1.8 🚫 `.gitignore`
-
 
 ### 📖 What is `.gitignore`?
 
@@ -2185,8 +2163,8 @@ node_modules/
 
 ---
 
+<a name="sec-1-9"></a>
 ## 1.9 ↩️ Git History, Undoing Changes & Recovery
-
 
 ### 💻 Git Log
 
@@ -2446,7 +2424,6 @@ git stash pop
 
 **stash = Temporarily keep unfinished changes**
 
-
 ---
 
 ### 💻 Git Reflog
@@ -2498,8 +2475,8 @@ Reflog is primarily a **local recovery mechanism**.
 
 ---
 
+<a name="sec-1-10"></a>
 ## 1.10 ⚡ Advanced Git Operations
-
 
 ### 💻 Git Cherry-Pick
 
@@ -2562,8 +2539,8 @@ In that case, cherry-pick can apply that particular commit.
 
 ---
 
+<a name="sec-1-11"></a>
 ## 1.11 🔐 GitHub Authentication
-
 
 To work with GitHub repositories securely, common authentication methods include:
 
@@ -2600,8 +2577,8 @@ SSH
 
 ---
 
+<a name="sec-1-12"></a>
 ## 1.12 🏷️ Git Tags
-
 
 A **tag** is a reference used to mark a specific point in Git history.
 
@@ -2676,8 +2653,8 @@ v2.0 → Second Release
 
 ---
 
+<a name="sec-1-13"></a>
 ## 1.13 ☁️ Git in DevOps
-
 
 ### 🚀 Why is Git Important in DevOps?
 
@@ -2918,12 +2895,8 @@ Deploys the application to the target environment.
 
 ---
 
-<a name="topic-14"></a>
-
----
-
+<a name="sec-1-14"></a>
 ## 1.14 🧪 Basic Git Practical
-
 
 ### 🎯 Goal
 
@@ -3062,12 +3035,8 @@ GitHub
 
 ---
 
-<a name="topic-15"></a>
-
----
-
+<a name="sec-1-15"></a>
 ## 1.15 🌍 Real-World Git Workflow
-
 
 Suppose five developers are working on a Java application.
 
@@ -3192,12 +3161,8 @@ This is how Git and GitHub become an important part of a DevOps CI/CD workflow.
 
 ---
 
-<a name="topic-16"></a>
-
----
-
+<a name="sec-1-16"></a>
 ## 1.16 ⭐ Advantages & Limitations
-
 
 ### ✅ Advantages of Git
 
@@ -3271,12 +3236,8 @@ Organizations can manage repository permissions.
 
 ---
 
-<a name="topic-17"></a>
-
----
-
+<a name="sec-1-17"></a>
 ## 1.17 ⚡ Quick Revision
-
 
 ### 🌿 Git
 
@@ -3470,8 +3431,8 @@ Clone
 
 ---
 
-## 📋 Git Command Cheat Sheet
-
+<a name="sec-1-18"></a>
+## 1.18 📋 Git Command Cheat Sheet
 
 ```bash
 # Check Git
@@ -3574,8 +3535,8 @@ git push origin v1.0
 
 ---
 
-## ⭐ Final Memory
-
+<a name="sec-1-19"></a>
+## 1.19 ⭐ Final Memory
 
 ```text
 Git
@@ -3612,17 +3573,17 @@ Deployment
 
 **Git + GitHub → Source Code Management in DevOps.**
 
-
 ---
 
+<a name="part-2"></a>
 # 📦 PART 2 — Maven — Build and Dependency Management
 
 > **Maven = Builds the Java project and manages its libraries**
 
 ---
 
+<a name="sec-2-1"></a>
 ## 2.1 📦 What is Maven?
-
 
 > **Maven = Build Automation and Dependency Management Tool**
 
@@ -3672,8 +3633,8 @@ to build and manage Java projects in a standard way.
 
 ---
 
+<a name="sec-2-2"></a>
 ## 2.2 🤔 Why Do We Use Maven?
-
 
 Suppose a Java team builds an application with many libraries.
 
@@ -3711,8 +3672,8 @@ Suppose a Java team builds an application with many libraries.
 
 ---
 
+<a name="sec-2-3"></a>
 ## 2.3 🧰 What Does Maven Provide?
-
 
 Maven provides:
 
@@ -3735,8 +3696,8 @@ Maven provides:
 
 ---
 
+<a name="sec-2-4"></a>
 ## 2.4 ⚙️ Installation and Setup
-
 
 Maven needs **Java (JDK)** first.
 
@@ -3756,8 +3717,8 @@ Important locations:
 
 ---
 
+<a name="sec-2-5"></a>
 ## 2.5 📁 Standard Project Structure
-
 
 ```text
 my-app/
@@ -3781,8 +3742,8 @@ mvn archetype:generate -DgroupId=com.example -DartifactId=my-app \
 
 ---
 
+<a name="sec-2-6"></a>
 ## 2.6 📄 pom.xml (Project Object Model)
-
 
 `pom.xml` is the **heart of Maven**. It describes the project, dependencies and build settings.
 
@@ -3813,8 +3774,8 @@ mvn archetype:generate -DgroupId=com.example -DartifactId=my-app \
 
 ---
 
+<a name="sec-2-7"></a>
 ## 2.7 🏷️ Maven Coordinates (GAV)
-
 
 Every artifact is identified by **three values**:
 
@@ -3832,8 +3793,8 @@ com.example : my-app : 1.0.0      ← unique address of the artifact
 
 ---
 
+<a name="sec-2-8"></a>
 ## 2.8 🔁 Build Lifecycle
-
 
 Maven has **3 built-in lifecycles**: `clean`, `default` (build), `site`.
 
@@ -3857,8 +3818,8 @@ validate → compile → test → package → verify → install → deploy
 
 ---
 
+<a name="sec-2-9"></a>
 ## 2.9 🧩 Plugins and Goals
-
 
 - 🧩 A **plugin** is a group of tasks. A **goal** is one task of a plugin.
 - 🧩 Phases are connected to plugin goals.
@@ -3873,8 +3834,8 @@ Run a goal directly: `mvn compiler:compile` (format `plugin:goal`).
 
 ---
 
+<a name="sec-2-10"></a>
 ## 2.10 📚 Dependencies and Scopes
-
 
 A dependency is a library the project needs. Maven also downloads **transitive dependencies** (dependencies of dependencies).
 
@@ -3894,8 +3855,8 @@ mvn dependency:resolve   # download dependencies
 
 ---
 
+<a name="sec-2-11"></a>
 ## 2.11 🌐 Maven Repositories
-
 
 ```text
 Local Repository (~/.m2)  →  Central Repository (Maven Central)  →  Remote / Private Repository (Nexus)
@@ -3911,8 +3872,8 @@ Flow: Maven looks in **Local → Central / Remote**. Found libraries are saved t
 
 ---
 
+<a name="sec-2-12"></a>
 ## 2.12 🛠️ settings.xml
-
 
 Used for **machine-level** settings, not project settings.
 
@@ -3946,8 +3907,8 @@ Common uses:
 
 ---
 
+<a name="sec-2-13"></a>
 ## 2.13 💻 Common Maven Commands
-
 
 | Command | Use |
 | --- | --- |
@@ -3963,8 +3924,8 @@ Common uses:
 
 ---
 
+<a name="sec-2-14"></a>
 ## 2.14 📦 Packaging Types
-
 
 | Packaging | Output | Use |
 | --- | --- | --- |
@@ -3975,8 +3936,8 @@ Common uses:
 
 ---
 
+<a name="sec-2-15"></a>
 ## 2.15 🏗️ Multi-Module Projects
-
 
 A **parent pom** (`packaging: pom`) builds many **child modules** together.
 
@@ -3998,8 +3959,8 @@ parent/
 
 ---
 
+<a name="sec-2-16"></a>
 ## 2.16 🔗 Maven in CI/CD (Jenkins)
-
 
 ```text
 Developer → Git → Jenkins → mvn clean package → SonarQube → mvn deploy → Nexus → Docker → Deploy
@@ -4024,8 +3985,8 @@ Maven produces the **artifact**. Nexus **stores** it. SonarQube **checks** its q
 
 ---
 
+<a name="sec-2-17"></a>
 ## 2.17 🏗️ Real Example: Build and Store a Java App
-
 
 ### 🎯 Requirement
 
@@ -4063,8 +4024,8 @@ A team wants to **build a Java application automatically, check it, and store th
 
 ---
 
+<a name="sec-2-18"></a>
 ## 2.18 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -4076,8 +4037,8 @@ A team wants to **build a Java application automatically, check it, and store th
 
 ---
 
+<a name="sec-2-19"></a>
 ## 2.19 📌 Maven Quick Revision
-
 
 - 📦 Maven = **build + dependency management** tool for Java
 - 📄 `pom.xml` = project description file
@@ -4090,8 +4051,8 @@ A team wants to **build a Java application automatically, check it, and store th
 
 ---
 
+<a name="sec-2-20"></a>
 ## 2.20 🧠⚡ Maven One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -4105,8 +4066,8 @@ A team wants to **build a Java application automatically, check it, and store th
 
 ---
 
+<a name="sec-2-21"></a>
 ## 2.21 🗺️ Maven Learning Map
-
 
 ```text
 Maven
@@ -4121,8 +4082,8 @@ Maven
 
 ---
 
+<a name="sec-2-22"></a>
 ## 2.22 ⭐ Maven Final Memory
-
 
 ```text
 How to build a Java project?              → mvn clean package
@@ -4133,17 +4094,17 @@ How to share the artifact with the team?  → mvn deploy to Nexus
 
 > **Maven builds the Java project and manages its libraries using pom.xml.**
 
-
 ---
 
+<a name="part-3"></a>
 # ⚙️ PART 3 — Jenkins — CI/CD Automation
 
 > **Jenkins = Automates Build → Test → Deploy (CI/CD)**
 
 ---
 
+<a name="sec-3-1"></a>
 ## 3.1 ⚙️ Jenkins Fundamentals
-
 
 ### 📖 What is Jenkins?
 
@@ -4167,8 +4128,6 @@ Jenkins also connects different tools and automates the flow between them.
 #### 🧠 Easy Memory
 
 > **Jenkins = Automation Server + CI/CD**
-
----
 
 ---
 
@@ -4227,8 +4186,6 @@ Deploy
 
 ---
 
----
-
 ### ⚙️ Jenkins Features
 
 Jenkins is an open-source automation server that can **Automate**:
@@ -4266,12 +4223,12 @@ and can connect **different tools**.
 
 ### ⚙️ Important Jenkins Terminology
 
-See **Section 28 — Quick Revision** for the final terminology table and memory map.
+See **Section 3.28 — Quick Revision** for the final terminology table and memory map.
 
 ---
 
+<a name="sec-3-2"></a>
 ## 3.2 ⚙️ CI/CD with Jenkins
-
 
 CI/CD in Jenkins
 
@@ -4391,12 +4348,8 @@ CD = Continuous Deployment
 
 ---
 
----
-
----
-
+<a name="sec-3-3"></a>
 ## 3.3 🧱 Jenkins Architecture
-
 
 Jenkins Architecture
 
@@ -4416,7 +4369,7 @@ Jenkins can use a **Controller-Agent architecture** to manage and distribute bui
 #### 🧠 Easy Memory
 
 > **Controller = Manages + Coordinates**
-> 
+>
 > **Agent = Executes Tasks**
 
 ### 🔹 Controller
@@ -4475,13 +4428,10 @@ Agent
 6. Pipeline selects the label
 ```
 
-
 ---
 
----
-
+<a name="sec-3-4"></a>
 ## 3.4 ⚙️ Jenkins Installation & Setup
-
 
 Jenkins Installation & Setup
 
@@ -4534,10 +4484,8 @@ Create Admin User
 
 ---
 
----
-
+<a name="sec-3-5"></a>
 ## 3.5 ⏱️ Jenkins UI & Jobs
-
 
 Jenkins Job
 
@@ -4611,8 +4559,6 @@ Job = Task given to Jenkins
 
 ---
 
----
-
 Jenkins Build, Workspace & Console Output
 
 ### 🔨 Build
@@ -4654,13 +4600,10 @@ Test
 
 Console Output shows the logs produced while a build is running. It is one of the first places to inspect when a build fails.
 
-
 ---
 
----
-
+<a name="sec-3-6"></a>
 ## 3.6 🧩 Jenkins Plugins
-
 
 Jenkins Plugin
 
@@ -4694,8 +4637,6 @@ More Tool Integrations
 
 ---
 
----
-
 ### ⚙️ Plugin Installation / Update
 
 Plugins are managed from Jenkins administration. Typical administration tasks include installing required plugins, updating plugins, reviewing dependencies, and removing unused plugins carefully.
@@ -4714,8 +4655,8 @@ A plugin can depend on other plugins. Dependency compatibility should be conside
 
 ---
 
+<a name="sec-3-7"></a>
 ## 3.7 🐙 Jenkins + Git / GitHub
-
 
 ### 🔹 SCM
 
@@ -4749,11 +4690,10 @@ Jenkins
 Automates Build / Test / Deploy
 ```
 
-
 ---
 
-## 🐙 Jenkins + GitHub
-
+<a name="sec-3-8"></a>
+## 3.8 🐙 Jenkins + GitHub
 
 GitHub is used to store and manage source code.
 
@@ -4785,8 +4725,6 @@ Jenkins → Automates the software delivery process
 
 ---
 
----
-
 ### 📁 Repository
 
 The repository contains the application source code and can also contain the `Jenkinsfile`.
@@ -4797,12 +4735,12 @@ The repository contains the application source code and can also contain the `Je
 
 ### 📜 Jenkinsfile from Git
 
-A Jenkinsfile can be stored in the Git repository so the Pipeline definition is version controlled. The detailed **Pipeline from SCM** concept is covered again in Section 18.
+A Jenkinsfile can be stored in the Git repository so the Pipeline definition is version controlled. The detailed **Pipeline from SCM** concept is covered again in Section 3.19.
 
 ---
 
-## 3.8 🔔 Jenkins Triggers
-
+<a name="sec-3-9"></a>
+## 3.9 🔔 Jenkins Triggers
 
 Jenkins Triggers
 
@@ -4866,16 +4804,14 @@ Jenkins periodically checks the source repository for changes.
 
 ---
 
----
-
 ### 🔹 Poll SCM
 
 With **Poll SCM**, Jenkins periodically checks the source repository for changes and can start a build when changes are detected.
 
 ---
 
-## 3.9 🔗 Jenkins Pipeline Fundamentals
-
+<a name="sec-3-10"></a>
+## 3.10 🔗 Jenkins Pipeline Fundamentals
 
 Jenkins Pipeline
 
@@ -4935,8 +4871,6 @@ Pipeline
 
 ---
 
----
-
 ### ⚙️ Groovy Basics for Jenkins
 
 Jenkins Pipeline uses Groovy-based syntax. Common constructs include blocks such as `pipeline {}`, `stage {}`, `steps {}`, `node {}`, `try/catch`, variables, strings, and function calls.
@@ -4976,8 +4910,8 @@ Stages make the pipeline easier to understand and manage.
 
 > **Stage = Major Section of a Pipeline**
 
-
 ---
+
 ### 🪜 Step
 
 ### 📌 Definition
@@ -5016,12 +4950,8 @@ Step     → Individual action
 
 ---
 
----
-
----
-
-## 3.10 🔗 Declarative Pipeline
-
+<a name="sec-3-11"></a>
+## 3.11 🔗 Declarative Pipeline
 
 ### 📖 What is Declarative Pipeline?
 
@@ -5071,8 +5001,8 @@ The Pipeline stage view is used to understand the execution of individual stages
 
 ---
 
-## 3.11 📝 Jenkinsfile Advanced Syntax
-
+<a name="sec-3-12"></a>
+## 3.12 📝 Jenkinsfile Advanced Syntax
 
 Jenkinsfile Advanced Syntax
 
@@ -5193,13 +5123,10 @@ Runs independent branches concurrently.
                   Deploy
 ```
 
-
 ---
 
----
-
-## 3.12 ⚖️ Declarative vs Scripted Pipeline
-
+<a name="sec-3-13"></a>
+## 3.13 ⚖️ Declarative vs Scripted Pipeline
 
 Declarative vs Scripted Pipeline
 
@@ -5241,13 +5168,10 @@ node {
 | Uses `pipeline {}` | Commonly uses `node {}` |
 | Good default for many teams | Useful for complex Groovy logic |
 
-
 ---
 
----
-
-## 3.13 🔤 Jenkins Environment Variables
-
+<a name="sec-3-14"></a>
+## 3.14 🔤 Jenkins Environment Variables
 
 Environment Variables
 
@@ -5278,13 +5202,10 @@ Then use them in steps:
 echo "Deploying ${env.APP_NAME}"
 ```
 
-
 ---
 
----
-
-## 3.14 🔤 Jenkins Parameters
-
+<a name="sec-3-15"></a>
+## 3.15 🔤 Jenkins Parameters
 
 Parameterized Builds
 
@@ -5328,13 +5249,10 @@ Jenkins Pipeline
 Use params.*
 ```
 
-
 ---
 
----
-
-## 3.15 🔑 Jenkins Credentials
-
+<a name="sec-3-16"></a>
+## 3.16 🔑 Jenkins Credentials
 
 Jenkins Credentials
 
@@ -5370,8 +5288,6 @@ Use When Required
 
 ---
 
----
-
 ### 🔑 Credentials ID
 
 A **Credentials ID** identifies a stored Jenkins credential so a Pipeline/job can reference the required credential without hard-coding the secret itself.
@@ -5392,8 +5308,8 @@ withCredentials([usernamePassword(
 
 ---
 
-## 3.16 📦 Jenkins + Maven
-
+<a name="sec-3-17"></a>
+## 3.17 📦 Jenkins + Maven
 
 Jenkins + Maven
 
@@ -5435,8 +5351,6 @@ Maven → Java Build
 
 ---
 
----
-
 ### 🔨 Build / Test / Package
 
 A typical Maven-driven Jenkins flow is:
@@ -5458,8 +5372,8 @@ JAR / WAR
 
 ---
 
-## 3.17 📦 Jenkins Artifacts
-
+<a name="sec-3-18"></a>
+## 3.18 📦 Jenkins Artifacts
 
 Jenkins Artifacts
 
@@ -5503,10 +5417,8 @@ post {
 
 ---
 
----
-
-## 3.18 🔗 Jenkins Pipeline from SCM
-
+<a name="sec-3-19"></a>
+## 3.19 🔗 Jenkins Pipeline from SCM
 
 Pipeline from SCM
 
@@ -5532,10 +5444,8 @@ Git Repository
 
 ---
 
----
-
-## 3.19 🔗 Multibranch Pipeline
-
+<a name="sec-3-20"></a>
+## 3.20 🔗 Multibranch Pipeline
 
 Multibranch Pipeline
 
@@ -5565,7 +5475,6 @@ Jenkins can manage the Pipeline for each discovered branch.
 - Jenkinsfile remains with the branch code
 - Useful for Git-based development workflows
 
-
 ---
 
 ### 🌿 Branch Discovery
@@ -5586,8 +5495,8 @@ Repository
 
 ---
 
-## 3.20 ⚙️ Jenkins Shared Libraries
-
+<a name="sec-3-21"></a>
+## 3.21 ⚙️ Jenkins Shared Libraries
 
 Shared Libraries
 
@@ -5619,13 +5528,10 @@ Example concept:
 buildApp()
 ```
 
-
 ---
 
----
-
-## 3.21 🔐 Jenkins Security
-
+<a name="sec-3-22"></a>
+## 3.22 🔐 Jenkins Security
 
 Jenkins Security
 
@@ -5665,7 +5571,6 @@ Viewer
 
 Users should receive only the permissions required for their responsibilities.
 
-
 ---
 
 ### 🔹 User Management
@@ -5674,8 +5579,8 @@ Jenkins security also includes managing users and assigning the permissions requ
 
 ---
 
-## 3.22 ⚙️ Jenkins Failure Handling
-
+<a name="sec-3-23"></a>
+## 3.23 ⚙️ Jenkins Failure Handling
 
 Failure Handling
 
@@ -5729,13 +5634,10 @@ Handle / Mark Failure
 post { failure { ... } }
 ```
 
-
 ---
 
----
-
-## 3.23 ⚙️ Jenkins Administration
-
+<a name="sec-3-24"></a>
+## 3.24 ⚙️ Jenkins Administration
 
 Jenkins Administration
 
@@ -5784,13 +5686,10 @@ A Jenkins backup strategy should protect important Jenkins configuration and job
 
 ---
 
----
-
-## 3.24 🧯 Jenkins Troubleshooting
-
+<a name="sec-3-25"></a>
+## 3.25 🧯 Jenkins Troubleshooting
 
 Jenkins Troubleshooting
-
 
 ### 🌐 1. Jenkins Service Not Starting
 
@@ -5869,10 +5768,8 @@ Check disk usage and clean unnecessary builds/workspaces/artifacts according to 
 
 ---
 
----
-
-## 3.25 🔄 Complete Jenkins CI/CD Workflow
-
+<a name="sec-3-26"></a>
+## 3.26 🔄 Complete Jenkins CI/CD Workflow
 
 Complete Jenkins CI/CD Workflow
 
@@ -5928,10 +5825,8 @@ Docker, Kubernetes, AWS, registries, security scanners, and deployment platforms
 
 ---
 
----
-
-## 3.26 🧪 Jenkins Practical Commands
-
+<a name="sec-3-27"></a>
+## 3.27 🧪 Jenkins Practical Commands
 
 Important Jenkins Commands
 
@@ -6018,14 +5913,8 @@ Package
 
 ---
 
----
-
----
-
----
-
-## 3.27 📌 Quick Revision
-
+<a name="sec-3-28"></a>
+## 3.28 📌 Quick Revision
 
 Important Jenkins Terms
 
@@ -6046,16 +5935,11 @@ Important Jenkins Terms
 | **Artifact** | Output produced by a build |
 | **Webhook** | Sends event notification to Jenkins |
 
-#### 🧠 Remember
-
-
----
-
 ---
 
 ### 💻 Important Commands
 
-See **Section 26 — Jenkins Practical Commands**.
+See **Section 3.27 — Jenkins Practical Commands**.
 
 ### 📝 Important Jenkinsfile Syntax
 
@@ -6091,9 +5975,6 @@ Artifact = Build output
 Trigger  = Starts Job/Pipeline
 ```
 
-
----
-
 ---
 
 ### 🌳 Final Jenkins Study Tree
@@ -6108,39 +5989,39 @@ JENKINS
 ├── 5. Jenkins UI & Jobs
 ├── 6. Jenkins Plugins
 ├── 7. Jenkins + Git / GitHub
-├── 8. Jenkins Triggers
-├── 9. Jenkins Pipeline Fundamentals
-├── 10. Declarative Pipeline
-├── 11. Jenkinsfile Advanced Syntax
-├── 12. Declarative vs Scripted Pipeline
-├── 13. Jenkins Environment Variables
-├── 14. Jenkins Parameters
-├── 15. Jenkins Credentials
-├── 16. Jenkins + Maven
-├── 17. Jenkins Artifacts
-├── 18. Jenkins Pipeline from SCM
-├── 19. Multibranch Pipeline
-├── 20. Jenkins Shared Libraries
-├── 21. Jenkins Security
-├── 22. Jenkins Failure Handling
-├── 23. Jenkins Administration
-├── 24. Jenkins Troubleshooting
-├── 25. Complete Jenkins CI/CD Workflow
-├── 26. Jenkins Practical Commands
-└── 27. Quick Revision
+├── 9. Jenkins Triggers
+├── 10. Jenkins Pipeline Fundamentals
+├── 11. Declarative Pipeline
+├── 12. Jenkinsfile Advanced Syntax
+├── 13. Declarative vs Scripted Pipeline
+├── 14. Jenkins Environment Variables
+├── 15. Jenkins Parameters
+├── 16. Jenkins Credentials
+├── 17. Jenkins + Maven
+├── 18. Jenkins Artifacts
+├── 19. Jenkins Pipeline from SCM
+├── 20. Multibranch Pipeline
+├── 21. Jenkins Shared Libraries
+├── 22. Jenkins Security
+├── 23. Jenkins Failure Handling
+├── 24. Jenkins Administration
+├── 25. Jenkins Troubleshooting
+├── 26. Complete Jenkins CI/CD Workflow
+├── 27. Jenkins Practical Commands
+└── 28. Quick Revision
 ```
-
 
 ---
 
+<a name="part-4"></a>
 # 🔍 PART 4 — SonarQube — Code Quality and Security
 
 > **SonarQube = Checks Code Quality and Security Before Release**
 
 ---
 
+<a name="sec-4-1"></a>
 ## 4.1 🔍 What is SonarQube?
-
 
 > **SonarQube = Code Quality and Security Inspection Platform**
 
@@ -6191,8 +6072,8 @@ to check and report code quality.
 
 ---
 
+<a name="sec-4-2"></a>
 ## 4.2 🤔 Why Do We Use SonarQube?
-
 
 Suppose many developers push code every day.
 
@@ -6229,8 +6110,8 @@ Suppose many developers push code every day.
 
 ---
 
+<a name="sec-4-3"></a>
 ## 4.3 🧰 What Does SonarQube Provide?
-
 
 SonarQube provides:
 
@@ -6255,8 +6136,8 @@ SonarQube provides:
 
 ---
 
+<a name="sec-4-4"></a>
 ## 4.4 🧱 SonarQube Architecture
-
 
 ```text
 ┌──────────────┐     ┌──────────────────┐     ┌────────────────┐
@@ -6276,8 +6157,8 @@ SonarQube provides:
 
 ---
 
+<a name="sec-4-5"></a>
 ## 4.5 ⚙️ Installation (Docker Method)
-
 
 ```bash
 docker run -d --name sonarqube -p 9000:9000 sonarqube:community
@@ -6291,8 +6172,8 @@ docker run -d --name sonarqube -p 9000:9000 sonarqube:community
 
 ---
 
+<a name="sec-4-6"></a>
 ## 4.6 📁 Projects, Tokens and Keys
-
 
 - 🔍 **Project** = one codebase analyzed in SonarQube
 - 🔑 **Project Key** = unique ID of the project
@@ -6302,8 +6183,8 @@ Create a token: `My Account → Security → Generate Token`.
 
 ---
 
+<a name="sec-4-7"></a>
 ## 4.7 🔬 Sonar Scanner
-
 
 Scanner is the client that analyzes the code.
 
@@ -6334,8 +6215,8 @@ mvn clean verify sonar:sonar \
 
 ---
 
+<a name="sec-4-8"></a>
 ## 4.8 📊 Issue Types and Severity
-
 
 | Type | Meaning |
 | --- | --- |
@@ -6348,8 +6229,8 @@ Severity levels: **Blocker, Critical, Major, Minor, Info** (newer versions also 
 
 ---
 
+<a name="sec-4-9"></a>
 ## 4.9 🚦 Quality Gate
-
 
 A **Quality Gate** is a set of conditions. If the code does not meet them, the gate **fails**.
 
@@ -6367,8 +6248,8 @@ Analysis → Quality Gate → ✅ Passed → continue pipeline
 
 ---
 
+<a name="sec-4-10"></a>
 ## 4.10 📏 Quality Profiles and Rules
-
 
 - ⚠️ **Rule** = one check (e.g. "do not leave unused variables")
 - 🚦 **Quality Profile** = a group of rules for one language
@@ -6376,8 +6257,8 @@ Analysis → Quality Gate → ✅ Passed → continue pipeline
 
 ---
 
+<a name="sec-4-11"></a>
 ## 4.11 🆕 New Code vs Overall Code
-
 
 - 🔢 **New Code** = code changed recently (since last version / N days)
 - 🔹 **Overall Code** = the whole project
@@ -6386,8 +6267,8 @@ Best practice: use the Quality Gate on **New Code** ("Clean as You Code"), so ol
 
 ---
 
+<a name="sec-4-12"></a>
 ## 4.12 🔗 SonarQube with Jenkins
-
 
 ```text
 Git → Jenkins → Build → Test → SonarQube Analysis → Quality Gate → Package → Deploy
@@ -6421,8 +6302,8 @@ stage('Quality Gate') {
 
 ---
 
+<a name="sec-4-13"></a>
 ## 4.13 🏗️ Real Example: Quality Check Before Deploy
-
 
 ### 🎯 Requirement
 
@@ -6460,8 +6341,8 @@ The team wants **only good-quality, tested code** to reach production.
 
 ---
 
+<a name="sec-4-14"></a>
 ## 4.14 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -6473,8 +6354,8 @@ The team wants **only good-quality, tested code** to reach production.
 
 ---
 
+<a name="sec-4-15"></a>
 ## 4.15 📌 SonarQube Quick Revision
-
 
 - 🔍 SonarQube = **static code analysis** and quality platform
 - 🧪 Finds **Bugs, Vulnerabilities, Hotspots, Code Smells, Duplications, Coverage gaps**
@@ -6485,8 +6366,8 @@ The team wants **only good-quality, tested code** to reach production.
 
 ---
 
+<a name="sec-4-16"></a>
 ## 4.16 🧠⚡ SonarQube One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -6500,8 +6381,8 @@ The team wants **only good-quality, tested code** to reach production.
 
 ---
 
+<a name="sec-4-17"></a>
 ## 4.17 🗺️ SonarQube Learning Map
-
 
 ```text
 SonarQube
@@ -6515,8 +6396,8 @@ SonarQube
 
 ---
 
+<a name="sec-4-18"></a>
 ## 4.18 ⭐ SonarQube Final Memory
-
 
 ```text
 How to check code quality automatically?   → SonarQube
@@ -6527,17 +6408,17 @@ How to connect with Jenkins?               → withSonarQubeEnv + waitForQuality
 
 > **SonarQube checks code quality and security, and the Quality Gate decides whether the code is good enough to move forward.**
 
-
 ---
 
+<a name="part-5"></a>
 # 🗄️ PART 5 — Nexus Repository — Artifact Repository Manager
 
 > **Nexus = Warehouse for Build Artifacts and Dependencies**
 
 ---
 
+<a name="sec-5-1"></a>
 ## 5.1 🗄️ What is Nexus Repository?
-
 
 > **Nexus = Repository Manager for Build Artifacts**
 
@@ -6582,8 +6463,8 @@ to store and share artifacts safely.
 
 ---
 
+<a name="sec-5-2"></a>
 ## 5.2 🤔 Why Do We Use Nexus?
-
 
 Suppose many projects build artifacts and need many libraries.
 
@@ -6620,8 +6501,8 @@ Suppose many projects build artifacts and need many libraries.
 
 ---
 
+<a name="sec-5-3"></a>
 ## 5.3 🧰 What Does Nexus Provide?
-
 
 Nexus provides:
 
@@ -6644,8 +6525,8 @@ Nexus provides:
 
 ---
 
+<a name="sec-5-4"></a>
 ## 5.4 🧱 Repository Types
-
 
 | Type | Meaning | Example |
 | --- | --- | --- |
@@ -6662,8 +6543,8 @@ maven-public (group)
 
 ---
 
+<a name="sec-5-5"></a>
 ## 5.5 🧬 Repository Formats
-
 
 Nexus supports many formats: **Maven2, npm, Docker, PyPI, NuGet, Raw, APT, Yum, Helm** and others.
 
@@ -6676,8 +6557,8 @@ Nexus supports many formats: **Maven2, npm, Docker, PyPI, NuGet, Raw, APT, Yum, 
 
 ---
 
+<a name="sec-5-6"></a>
 ## 5.6 🔁 Release vs Snapshot
-
 
 | Policy | Meaning |
 | --- | --- |
@@ -6688,8 +6569,8 @@ Maven decides the repository from the **version name** in `pom.xml`.
 
 ---
 
+<a name="sec-5-7"></a>
 ## 5.7 ⚙️ Installation (Docker Method)
-
 
 ```bash
 docker run -d --name nexus -p 8081:8081 sonatype/nexus3
@@ -6705,8 +6586,8 @@ docker run -d --name nexus -p 8081:8081 -v nexus-data:/nexus-data sonatype/nexus
 
 ---
 
+<a name="sec-5-8"></a>
 ## 5.8 👥 Users, Roles and Privileges
-
 
 ```text
 Privilege → Role → User
@@ -6720,8 +6601,8 @@ Best practice: create a separate **deployment user** for Jenkins instead of usin
 
 ---
 
+<a name="sec-5-9"></a>
 ## 5.9 📤 Uploading Artifacts with Maven
-
 
 In `pom.xml`:
 
@@ -6763,8 +6644,8 @@ mvn clean deploy
 
 ---
 
+<a name="sec-5-10"></a>
 ## 5.10 📥 Downloading Dependencies from Nexus
-
 
 Use Nexus as a **mirror** in `settings.xml`:
 
@@ -6782,8 +6663,8 @@ Now all dependency requests go to Nexus first. Nexus downloads from Maven Centra
 
 ---
 
+<a name="sec-5-11"></a>
 ## 5.11 🐳 Docker Registry in Nexus
-
 
 Nexus can work as a **private Docker registry**.
 
@@ -6798,8 +6679,8 @@ docker pull nexus.example.com:8082/my-app:1.0
 
 ---
 
+<a name="sec-5-12"></a>
 ## 5.12 🧹 Cleanup Policies and Storage
-
 
 Old snapshots can fill the disk.
 
@@ -6811,8 +6692,8 @@ Blob Store = the place on disk where Nexus keeps files.
 
 ---
 
+<a name="sec-5-13"></a>
 ## 5.13 🔗 Nexus in CI/CD
-
 
 ```text
 Git → Jenkins → Maven Build → SonarQube → mvn deploy → Nexus → Docker Build → Kubernetes
@@ -6830,8 +6711,8 @@ stage('Publish to Nexus') {
 
 ---
 
+<a name="sec-5-14"></a>
 ## 5.14 🏗️ Real Example: Store and Reuse a Build
-
 
 ### 🎯 Requirement
 
@@ -6868,8 +6749,8 @@ The team wants to **build once and deploy the same artifact to Test, Stage and P
 
 ---
 
+<a name="sec-5-15"></a>
 ## 5.15 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -6881,8 +6762,8 @@ The team wants to **build once and deploy the same artifact to Test, Stage and P
 
 ---
 
+<a name="sec-5-16"></a>
 ## 5.16 📌 Nexus Quick Revision
-
 
 - 🗄️ Nexus = **repository manager** for artifacts
 - 🖥️ Types: **Hosted** (own), **Proxy** (cache), **Group** (combined URL)
@@ -6894,8 +6775,8 @@ The team wants to **build once and deploy the same artifact to Test, Stage and P
 
 ---
 
+<a name="sec-5-17"></a>
 ## 5.17 🧠⚡ Nexus One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -6909,8 +6790,8 @@ The team wants to **build once and deploy the same artifact to Test, Stage and P
 
 ---
 
+<a name="sec-5-18"></a>
 ## 5.18 🗺️ Nexus Learning Map
-
 
 ```text
 Nexus
@@ -6925,8 +6806,8 @@ Nexus
 
 ---
 
+<a name="sec-5-19"></a>
 ## 5.19 ⭐ Nexus Final Memory
-
 
 ```text
 Where to store build artifacts?            → Nexus
@@ -6937,17 +6818,17 @@ How to avoid rebuilding for each env?      → Promote the same artifact from Ne
 
 > **Nexus stores and manages artifacts so every environment uses the same trusted build.**
 
-
 ---
 
+<a name="part-6"></a>
 # 🐳 PART 6 — Docker — Containers
 
 > **Docker = Package the App and Its Dependencies into a Container**
 
 ---
 
+<a name="sec-6-1"></a>
 ## 6.1 📖 What is Docker?
-
 
 ### 📌 Technical Definition
 
@@ -6993,11 +6874,10 @@ Configuration
      Container
 ```
 
-
 ---
 
+<a name="sec-6-2"></a>
 ## 6.2 🤔 Why Do We Use Docker?
-
 
 An application may work on a developer's laptop but fail on another server because the environment is different.
 
@@ -7045,8 +6925,8 @@ Application + Dependencies
 
 ---
 
+<a name="sec-6-3"></a>
 ## 6.3 ⚙️ What Does Docker Provide?
-
 
 Docker provides important components such as:
 
@@ -7068,8 +6948,8 @@ These components work together to **build, run, store, connect, and manage conta
 
 ---
 
+<a name="sec-6-4"></a>
 ## 6.4 ⚙️ What Does Docker Do?
-
 
 Docker allows us to:
 
@@ -7103,8 +6983,8 @@ Running Application
 
 ---
 
+<a name="sec-6-5"></a>
 ## 6.5 📖 What is a Container?
-
 
 ### 📌 Definition
 
@@ -7167,8 +7047,8 @@ Container is deleted
 
 ---
 
+<a name="sec-6-6"></a>
 ## 6.6 📖 What is a Docker Image?
-
 
 ### 📌 Definition
 
@@ -7199,8 +7079,8 @@ Running Application
 
 ---
 
+<a name="sec-6-7"></a>
 ## 6.7 ⚖️ Image vs Container
-
 
 | Docker Image | Docker Container |
 |---|---|
@@ -7221,13 +7101,13 @@ APPLICATION RUNNING
 
 #### ⭐ Golden Rule
 
-> **Image = Blueprint**  
+> **Image = Blueprint**
 > **Container = Running Instance**
 
 ---
 
+<a name="sec-6-8"></a>
 ## 6.8 📖 What is Dockerfile?
-
 
 ### 📌 Definition
 
@@ -7293,8 +7173,8 @@ ENTRYPOINT
 
 ---
 
+<a name="sec-6-9"></a>
 ## 6.9 🐳 Docker Engine
-
 
 ### 📌 Definition
 
@@ -7327,11 +7207,10 @@ Docker Engine
 Containers
 ```
 
-
 ---
 
+<a name="sec-6-10"></a>
 ## 6.10 🧱 Docker Architecture
-
 
 Docker follows a **client-server architecture**.
 
@@ -7358,8 +7237,8 @@ The Docker Engine performs operations such as building, running, and managing co
 
 ---
 
+<a name="sec-6-11"></a>
 ## 6.11 🐳 Docker Client / Docker CLI
-
 
 ### 📌 Definition
 
@@ -7387,11 +7266,10 @@ Docker Engine
 Docker Resources
 ```
 
-
 ---
 
+<a name="sec-6-12"></a>
 ## 6.12 🗄️ Docker Registry
-
 
 ### 📌 Definition
 
@@ -7429,8 +7307,8 @@ Another Server
 
 ---
 
+<a name="sec-6-13"></a>
 ## 6.13 🐳 Docker Hub
-
 
 ### 📌 Definition
 
@@ -7457,8 +7335,8 @@ This downloads the Nginx image from a configured registry, commonly Docker Hub.
 
 ---
 
+<a name="sec-6-14"></a>
 ## 6.14 💾 Docker Volume
-
 
 ### 📌 Definition
 
@@ -7574,8 +7452,8 @@ Container
 
 ---
 
+<a name="sec-6-15"></a>
 ## 6.15 🌐 Docker Network
-
 
 ### 📌 Definition
 
@@ -7673,8 +7551,8 @@ instead of using the container IP.
 
 ---
 
+<a name="sec-6-16"></a>
 ## 6.16 🧩 Docker Compose
-
 
 ### 📌 Definition
 
@@ -7766,8 +7644,8 @@ Backend → mysql:3306
 
 ---
 
+<a name="sec-6-17"></a>
 ## 6.17 🐳 Docker in DevOps
-
 
 Docker is widely used in DevOps because it makes application packaging and deployment more consistent.
 
@@ -7799,8 +7677,8 @@ Application Running
 
 ---
 
+<a name="sec-6-18"></a>
 ## 6.18 🐳 Docker + Jenkins
-
 
 Jenkins can automate Docker operations.
 
@@ -7834,8 +7712,8 @@ Docker → Packages and runs applications in containers
 
 ---
 
+<a name="sec-6-19"></a>
 ## 6.19 🐳 Docker + Kubernetes
-
 
 Docker and Kubernetes are often used together in container-based environments.
 
@@ -7875,8 +7753,8 @@ Kubernetes
 
 ---
 
+<a name="sec-6-20"></a>
 ## 6.20 🐳 Docker + AWS
-
 
 Docker can be used to run containerized applications on AWS.
 
@@ -7914,8 +7792,8 @@ ECS / EKS
 
 ---
 
+<a name="sec-6-21"></a>
 ## 6.21 🔁 Docker Image Lifecycle
-
 
 A common Docker Image workflow is:
 
@@ -7945,8 +7823,8 @@ Container
 
 ---
 
+<a name="sec-6-22"></a>
 ## 6.22 💻 Important Docker Commands
-
 
 ### 🔍 Check Docker Version
 
@@ -8086,8 +7964,8 @@ docker exec -it myapp bash
 
 ---
 
+<a name="sec-6-23"></a>
 ## 6.23 💻 Important Dockerfile Example
-
 
 ```dockerfile
 FROM eclipse-temurin:17
@@ -8147,8 +8025,8 @@ FROM → WORKDIR → COPY → EXPOSE → CMD
 
 ---
 
+<a name="sec-6-24"></a>
 ## 6.24 🧪 Basic Docker Practical
-
 
 ### 🎯 Goal
 
@@ -8270,8 +8148,8 @@ Remove
 
 ---
 
+<a name="sec-6-25"></a>
 ## 6.25 🌍 Real-World Example
-
 
 Suppose a company has a Java application.
 
@@ -8316,8 +8194,8 @@ Application Running
 
 ---
 
+<a name="sec-6-26"></a>
 ## 6.26 ⭐ Advantages of Docker
-
 
 ### 🔹 1️⃣ Consistency
 
@@ -8367,8 +8245,8 @@ CI/CD
 
 ---
 
+<a name="sec-6-27"></a>
 ## 6.27 ⭐ Disadvantages of Docker
-
 
 ### 🔐 1️⃣ Security
 
@@ -8407,8 +8285,8 @@ There are several concepts to learn:
 
 ---
 
+<a name="sec-6-28"></a>
 ## 6.28 ⚖️ Docker vs Virtual Machine
-
 
 | Feature | Docker Container | Virtual Machine |
 |---|---|---|
@@ -8454,8 +8332,8 @@ Host Machine
 
 ---
 
+<a name="sec-6-29"></a>
 ## 6.29 ⚖️ Dockerfile vs Image vs Container
-
 
 ### 📄 Dockerfile
 
@@ -8491,8 +8369,8 @@ Application Running
 
 ---
 
+<a name="sec-6-30"></a>
 ## 6.30 ⚖️ Docker vs Kubernetes
-
 
 ### 🐳 Docker
 
@@ -8529,14 +8407,8 @@ Used to:
 
 ---
 
-
----
-
-
----
-
+<a name="sec-6-31"></a>
 ## 6.31 📌 Quick Revision
-
 
 ### 🐳 Docker
 
@@ -8628,8 +8500,8 @@ Kubernetes / AWS
 
 ---
 
+<a name="sec-6-32"></a>
 ## 6.32 🐳 Docker in DevOps Ecosystem
-
 
 ### 🌐 Complete Ecosystem
 
@@ -8661,8 +8533,8 @@ Running 🚀
 
 ---
 
+<a name="sec-6-33"></a>
 ## 6.33 📌 Docker Quick Revision & Cheat Sheet
-
 
 ### ⭐ Docker in One Line
 
@@ -8946,11 +8818,8 @@ Application
 
 ---
 
-
----
-
+<a name="sec-6-34"></a>
 ## 6.34 🧠 Super Memory Map
-
 
 ```text
                  🐳 DOCKER
@@ -9005,8 +8874,8 @@ Application
 
 ---
 
-## 🏆 Docker Super Memory
-
+<a name="sec-6-35"></a>
+## 6.35 🏆 Docker Super Memory
 
 ```text
 Dockerfile
@@ -9034,17 +8903,17 @@ Application Running
 
 > **Docker packages an application and its dependencies into a container so it can run consistently across different environments.**
 
-
 ---
 
+<a name="part-7"></a>
 # ☸️ PART 7 — Kubernetes — Container Orchestration
 
 > **Kubernetes = Run, Scale and Heal Containers Automatically**
 
 ---
 
+<a name="sec-7-1"></a>
 ## 7.1 ☸️ Kubernetes Fundamentals
-
 
 ### 📌 What Is Kubernetes?
 
@@ -9054,7 +8923,6 @@ It automates tasks such as starting containers, replacing failed application ins
 
 💡 **Example:**
 Suppose an application needs 3 replicas. Kubernetes manages these replicas and works to maintaine required number if one fails.
-
 
 ### ❓ Why Do We Use Kubernetes?
 
@@ -9076,39 +8944,47 @@ Kubernetes helps with:
 💡 **Example:**
 Suppose an application needs 3 replicas. We specify replicas: 3 in a Deployment. If a Pod fails, Kubernetes works to restore the required number of replicas.
 
-
 ### 🌟 Kubernetes Features and Benefits
 
 #### 🩹 Self-Healing
+
 Restarts failed containers and replaces failed Pods when required.
 
 #### 📈 Scaling
+
 Kubernetes allows us to increase or decrease application replicas manually or automatically using autoscalers.
 
 #### 🌐 Service Discovery
+
 Kubernetes DNS allows applications to discover and communicate with Services using their names.
 
 #### ⚖️ Load Distribution
+
 Services provide stable endpoints and distribute eligible traffic across backend Pods.
 
 #### 🔄 Rolling Updates
+
 Deployments can gradually replace old application replicas with new ones.
 
 #### ↩️ Rollbacks
+
 Deployments allow us to return to a previous revision when an update causes problems.
 
 #### 💾 Storage Management
+
 Kubernetes supports application storage through Volumes, PersistentVolumes (PVs), PersistentVolumeClaims (PVCs), and StorageClasses.
 
 #### 📊 Resource Management
+
 CPU and memory requests and limits help manage workload resources.
 
 #### ⚙️ Configuration Management
+
 ConfigMaps and Secrets allow configuration to be separated from container images.
 
 #### 📝 Declarative Management
-Users describe the desired state, and Kubernetes continuously works to reconcile the actual state with it.
 
+Users describe the desired state, and Kubernetes continuously works to reconcile the actual state with it.
 
 ### 📚 Important Kubernetes Terminology
 
@@ -9167,11 +9043,10 @@ kubectl create deployment nginx --image=nginx:stable
 🔧 **Use Case:**
 Use Case: Quick testing, learning, and creating resources directly.
 
-
 ---
 
+<a name="sec-7-2"></a>
 ## 7.2 🧱 Kubernetes Architecture
-
 
 ### 📌 Architecture Overview
 
@@ -9220,7 +9095,6 @@ Main components:
 3. Scheduler
 4. Controller Manager
 
-
 ### 🖥️ Worker Node
 
 A Worker Node is a machine that runs application workloads inside Pods.
@@ -9233,7 +9107,6 @@ Main components:
 4. kube-proxy – Implements Service networking rules when used by the cluster.
 
 A Worker Node can run multiple Pods depending on available resources and scheduling requirements.
-
 
 ### 🌐 API Server
 
@@ -9255,7 +9128,6 @@ kubectl get pods
 ```
 This command sends a request to the API Server, which returns information about Pods.
 
-
 ### 🗄️ etcd
 
 etcd is a distributed key-value store that saves Kubernetes cluster state.
@@ -9274,7 +9146,6 @@ etcd stores cluster configuration and resource data, not container images or ord
 
 Production clusters should protect etcd using access controls, backups, and encryption.
 
-
 ### 📍 Scheduler
 
 The Scheduler selects a suitable Worker Node for a Pod that has not yet been assigned to a node.
@@ -9290,7 +9161,6 @@ It considers:
 
 After selecting a node, the Scheduler records the assignment. The Kubelet on that node then works to start the Pod.
 
-
 ### 🔄 Controller Manager
 
 The Controller Manager runs controllers that work to match the actual state with the desired state.
@@ -9305,7 +9175,6 @@ Examples:
 💡 **Example:**
 If a ReplicaSet requires three Pods but only two exist, its controller works to create another Pod.
 
-
 ### ⚙️ Kubelet
 
 Kubelet is an agent that runs on each Worker Node.
@@ -9317,14 +9186,12 @@ Its responsibilities include:
 - Reporting Pod and node status.
 - Running configured health probes.
 
-
 ### 🔀 kube-proxy
 
 kube-proxy implements networking rules that allow Kubernetes Services to route traffic to eligible backend Pods, when the cluster uses kube-proxy
 
 📌 **Important:**
 Some networking implementations provide Service functionality without kube-proxy.
-
 
 ### 📦 Container Runtime
 
@@ -9338,7 +9205,6 @@ Examples:
 Kubelet communicates with the runtime through the Container Runtime Interface (CRI).
 
 Docker-built container images can generally run in Kubernetes, but Docker Engine is not normally the direct runtime on modern Kubernetes nodes.
-
 
 ### 🔄 How Kubernetes Works: Complete Workflow
 
@@ -9366,8 +9232,8 @@ Easy way to remember:
 
 ---
 
+<a name="sec-7-3"></a>
 ## 7.3 ☸️ Kubernetes Objects and Workloads
-
 
 ### 📦 Pod
 
@@ -9410,7 +9276,6 @@ kubectl delete pod nginx-pod
 ```
 
 📌 **Important:** `containerPort` describes the port used by the container. It does **not** make the Pod available from outside the cluster by itself.
-
 
 ### 🔄 Pod Lifecycle and Container States
 
@@ -9481,7 +9346,6 @@ kubectl delete rs nginx-rs
 
 📌 **Important:** For most applications, create a **Deployment**. The Deployment manages the ReplicaSet for you.
 
-
 ### 🚀 Deployment
 
 A **Deployment** manages stateless application Pods by managing ReplicaSets. It helps you update and roll back an application safely.
@@ -9537,7 +9401,6 @@ Update the image:
 kubectl set image deployment/nginx-deployment nginx=nginx:1.28
 ```
 
-
 ### 🗃️ StatefulSet
 
 A **StatefulSet** manages applications that need stable Pod names or stable storage, often both.
@@ -9561,7 +9424,6 @@ A StatefulSet can use `volumeClaimTemplates` to create a separate PersistentVolu
 
 📌 **Important:** A StatefulSet does not automatically set up database replication, backups, or data consistency. These need to be handled separately.
 
-
 ### 🖥️ DaemonSet
 
 A **DaemonSet** makes sure a Pod runs on each node that is eligible under its scheduling rules.
@@ -9574,7 +9436,6 @@ Common uses:
 - Storage agents.
 
 When a new eligible node joins the cluster, the DaemonSet controller works to run the required Pod on it.
-
 
 ### 🧰 Job
 
@@ -9612,7 +9473,6 @@ kubectl get jobs
 kubectl logs job/example-job
 ```
 
-
 ### ⏰ CronJob
 
 A **CronJob** creates Jobs on a schedule.
@@ -9649,7 +9509,6 @@ kubectl get jobs
 
 📌 **Important:** A scheduled Job may not start at the exact second shown by the clock. For production tasks, think about missed schedules, retries, overlapping Jobs, and making the task safe to run more than once.
 
-
 ### 📊 Deployment vs StatefulSet vs DaemonSet vs Job vs CronJob
 
 - **Deployment:** For interchangeable replicas, usually for stateless apps.
@@ -9682,7 +9541,6 @@ spec:
       image: nginx:stable
 ```
 
-
 ### 📦 Sidecar Containers and Multi-Container Pods
 
 A Pod can run more than one container when the containers need to work closely together.
@@ -9698,7 +9556,6 @@ Containers in the same Pod share the Pod's network and can share volumes when co
 **Sidecar:** A helper container that runs alongside the main application container and adds a supporting feature.
 
 📌 **Important:** Not every Pod with multiple containers uses a sidecar pattern. Put containers in one Pod when they need to share networking, storage, or a lifecycle closely.
-
 
 ### 🗂️ Namespaces
 
@@ -9770,8 +9627,8 @@ metadata:
 
 ---
 
+<a name="sec-7-4"></a>
 ## 7.4 🌐 Kubernetes Networking
-
 
 ### 🌐 Cluster Networking
 
@@ -9791,7 +9648,6 @@ Examples:
 - Flannel
 
 Each plugin has different features and configuration options.
-
 
 ### 🔗 Pod Networking
 
@@ -9845,7 +9701,6 @@ kubectl describe service nginx-service
 kubectl get endpointslices
 ```
 
-
 ### 📋 Service Types
 
 #### 🔒 ClusterIP
@@ -9882,7 +9737,6 @@ spec:
   externalName: example.com
 ```
 
-
 ### 🔗 EndpointSlices
 
 **EndpointSlices** list the network endpoints connected to a Service. These endpoints often represent the Pods that receive Service traffic.
@@ -9913,7 +9767,6 @@ http://nginx-service.development.svc.cluster.local
 ```
 
 The full DNS domain can be different depending on the cluster setup.
-
 
 ### 🌐 Ingress
 
@@ -9965,7 +9818,6 @@ Depending on the implementation, Gateway API can support more detailed routing a
 
 📌 **Important:** You need a compatible implementation and the required CRDs to use Gateway API resources.
 
-
 ### 🛡️ NetworkPolicy
 
 A **NetworkPolicy** sets rules for which network traffic can reach selected Pods and which traffic those Pods can send.
@@ -10002,11 +9854,10 @@ This policy allows matching frontend Pods to send incoming traffic to matching b
 
 📌 **Important:** The YAML being accepted does not mean the policy is enforced. The network implementation must support it.
 
-
 ---
 
+<a name="sec-7-5"></a>
 ## 7.5 💾 Kubernetes Storage
-
 
 ### 💾 Volumes
 
@@ -10029,13 +9880,11 @@ spec:
 
 `emptyDir` is created for the Pod and removed when the Pod is removed. If a container restarts but the Pod stays, the `emptyDir` data normally remains.
 
-
 ### 💾 PersistentVolume (PV)
 
 A **PersistentVolume (PV)** represents storage that Kubernetes can make available to workloads.
 
 It can be created manually by an administrator or created automatically through dynamic provisioning. The actual storage may be a cloud disk, network storage, or another supported storage system.
-
 
 ### 💾 PersistentVolumeClaim (PVC)
 
@@ -10068,7 +9917,6 @@ kubectl get pvc
 kubectl describe pvc app-pvc
 ```
 
-
 ### 🗃️ StorageClass
 
 A **StorageClass** describes how a type of storage should be created dynamically.
@@ -10091,7 +9939,6 @@ provisioner: example.com/csi-driver
 ```
 
 📌 **Important:** `example.com/csi-driver` is only a placeholder. A real StorageClass needs a supported provisioner and the required infrastructure.
-
 
 ### 🔐 Access Modes
 
@@ -10116,11 +9963,10 @@ provisioner: example.com/csi-driver
 
 **Dynamic Provisioning:** A PVC can trigger storage creation through a StorageClass and a supported provisioner.
 
-
 ---
 
+<a name="sec-7-6"></a>
 ## 7.6 🔧 Configuration and Security
-
 
 ### ⚙️ ConfigMap
 
@@ -10153,7 +9999,6 @@ kubectl describe configmap app-config
 ```
 
 📌 **Important:** Updating a ConfigMap does not automatically change environment variables inside containers that are already running. Mounted files behave differently, and the application may still need to reload the settings.
-
 
 ### 🔐 Secret
 
@@ -10191,7 +10036,6 @@ Security points:
 
 📌 **Important:** Updating a Secret does not automatically change environment variable values inside already-running containers.
 
-
 ### 👤 ServiceAccount
 
 A **ServiceAccount** gives a process running in a Pod an identity when it needs to use the Kubernetes API.
@@ -10205,7 +10049,6 @@ Common uses:
 - Giving a workload its own identity.
 
 📌 **Important:** Give an application only the permissions it needs.
-
 
 ### 🛡️ RBAC
 
@@ -10229,7 +10072,6 @@ rules:
     resources: ["pods"]
     verbs: ["get", "list", "watch"]
 ```
-
 
 ### 🔒 SecurityContext
 
@@ -10266,7 +10108,6 @@ spec:
 
 📌 **Important:** The security settings must work with the selected image and application. Check the application's runtime needs before using strict settings in production.
 
-
 ### 📊 Resource Requests and Limits
 
 **Requests:** The CPU and memory a container asks Kubernetes to reserve for scheduling decisions.
@@ -10290,7 +10131,6 @@ resources:
 
 If a container goes over its memory limit, it may be stopped because of an out-of-memory condition. If it reaches its CPU limit, it may be throttled. If the cluster cannot meet a Pod's resource requests, the Pod may stay Pending.
 
-
 ### ✅ Kubernetes Security Best Practices
 
 1. Use RBAC with the least permissions needed.
@@ -10308,8 +10148,8 @@ If a container goes over its memory limit, it may be stopped because of an out-o
 
 ---
 
+<a name="sec-7-7"></a>
 ## 7.7 ❤️ Health Checks and Probes
-
 
 ### 🩺 Why Are Probes Needed?
 
@@ -10392,11 +10232,10 @@ kubectl get pods
 
 📌 **Important:** Probe endpoints should check the real health of the app. A badly designed liveness check can cause repeated restarts when the system is busy.
 
-
 ---
 
+<a name="sec-7-8"></a>
 ## 7.8 📅 Scheduling and Scaling
-
 
 ### 📍 Node Selector
 
@@ -10416,14 +10255,12 @@ Add the label to a node:
 kubectl label nodes <node-name> disktype=ssd
 ```
 
-
 ### 📍 Node Affinity
 
 **Node affinity** gives more control over which nodes can run a Pod. It supports rules that are required and rules that are preferred.
 
 - **Required:** The Pod must match the rule to be scheduled on a node.
 - **Preferred:** The Scheduler tries to follow the rule but can choose another suitable node.
-
 
 ### 📍 Taints and Tolerations
 
@@ -10451,7 +10288,6 @@ Common effects:
 - **PreferNoSchedule:** Kubernetes tries to avoid that node for Pods without a matching toleration.
 - **NoExecute:** Pods without a matching toleration may be evicted, and new ones without it are not scheduled there.
 
-
 ### 📍 Pod Affinity and Anti-Affinity
 
 - **Pod affinity:** Tells Kubernetes to place a Pod near other matching Pods, either as a requirement or a preference.
@@ -10462,7 +10298,6 @@ Use cases:
 - Keeping related workloads close together.
 - Spreading replicas across different nodes.
 - Reducing the effect of a node failure.
-
 
 ### 📍 Topology Spread Constraints
 
@@ -10523,11 +10358,10 @@ It focuses on the resources given to each container, while HPA mainly changes th
 
 It can add nodes when Pods cannot be scheduled because there is not enough capacity. It may also remove suitable underused nodes when it is safe to do so.
 
-
 ---
 
+<a name="sec-7-9"></a>
 ## 7.9 🧪 Practical kubectl Commands
-
 
 ### 🔎 Cluster Information
 
@@ -10637,8 +10471,8 @@ Be careful when changing contexts. Your next command may affect a different clus
 
 ---
 
+<a name="sec-7-10"></a>
 ## 7.10 🧪 Complete Practical: Deploy an Application
-
 
 ### 🚀 Create a Deployment and Service
 
@@ -10788,8 +10622,8 @@ This deletes the Deployment and Service created by this manifest.
 
 ---
 
+<a name="sec-7-11"></a>
 ## 7.11 🧯 Troubleshooting
-
 
 ### 📦 Pod Pending
 
@@ -10994,8 +10828,8 @@ Do not delete resources immediately without first understanding the problem.
 
 ---
 
+<a name="sec-7-12"></a>
 ## 7.12 ⚖️ Important Comparisons
-
 
 ### 📦 Pod vs Container
 
@@ -11061,10 +10895,8 @@ Do not delete resources immediately without first understanding the problem.
 
 ---
 
----
-
+<a name="sec-7-13"></a>
 ## 7.13 ⚡ Final Revision: How Everything Connects
-
 
 1. A developer builds a container image.
 2. The image is saved in a container registry.
@@ -11104,17 +10936,17 @@ KUBERNETES
 └── 13. Final Revision: How Everything Connects
 ```
 
-
 ---
 
+<a name="part-8"></a>
 # 🏗️ PART 8 — Terraform — Infrastructure as Code
 
 > **Terraform = Create and Manage Infrastructure Using Code**
 
 ---
 
+<a name="sec-8-1"></a>
 ## 8.1 📖 What is Terraform?
-
 
 ### 🔹 Technical Definition
 
@@ -11169,11 +11001,10 @@ EC2 Instance
 
 ---
 
+<a name="sec-8-2"></a>
 ## 8.2 🤔 Why Do We Use Terraform?
 
-
 ### ❌ Without Terraform
-
 
 ### 🖥️ AWS Console
 
@@ -11202,7 +11033,6 @@ This can take time and can cause configuration mistakes.
 
 ### ✅ With Terraform
 
-
 **Terraform** Code
 ```text
       ↓
@@ -11217,25 +11047,20 @@ AWS Infrastructure
 
 ### 🚀 Main Benefits of Terraform
 
-
 **1. Automation**
-
 
 **Terraform** reduces manual infrastructure work.
 
 **2. Repeatability**
 
-
 The same **Terraform** configuration can be used again.
 
 **3. Consistency**
-
 
 The infrastructure can be created using the same configuration
 each time.
 
 **4. Version Control**
-
 
 **Terraform** code can be stored in **Git**/**GitHub**.
 
@@ -11255,53 +11080,43 @@ We can track changes made to infrastructure code.
 
 **5. Easy Management**
 
-
 Instead of manually managing many resources, we can manage
 them through code.
 
 **6. Multi-Cloud Support**
-
 
 **Terraform** can work with different platforms using
 providers.
 
 ---
 
-
 ### ⭐ Advantages of Terraform
 
 **1. Infrastructure as Code**
-
 
 Infrastructure is defined using code.
 
 **2. Automation**
 
-
 Reduces manual infrastructure creation.
 
 **3. Repeatable**
-
 
 The same configuration can be used again.
 
 **4. Version Control**
 
-
 **Terraform** files can be stored in **Git**.
 
 **5. Multi-Cloud**
-
 
 **Terraform** supports many providers and platforms.
 
 **6. Plan Before Apply**
 
-
 We can preview changes before making them.
 
 **7. Reusable**
-
 
 Modules and variables make configurations reusable.
 
@@ -11311,47 +11126,39 @@ Modules and variables make configurations reusable.
 
 **1. State Management**
 
-
 **Terraform** state must be managed carefully, especially in
 teams.
 
 **2. Learning Curve**
-
 
 Beginners need to understand **HCL**, providers, resources,
 state, and modules.
 
 **3. Manual Changes Can Cause Drift**
 
-
 Changing infrastructure directly outside **Terraform** can
 create differences.
 
 **4. Provider Differences**
-
 
 Different cloud providers have different resource types and
 configurations.
 
 **5. Sensitive Data**
 
-
 **State** files may contain sensitive information, so they
 must be protected.
 
 ---
 
----
-
+<a name="sec-8-3"></a>
 ## 8.3 📖 What is Infrastructure as Code (IaC)?
-
 
 **Infrastructure as Code** means managing infrastructure using
 code or configuration files instead of manually creating
 resources.
 
 ### 💡 Simple Meaning
-
 
 Instead of clicking:
 
@@ -11382,8 +11189,8 @@ IaC = Infrastructure managed using code.
 
 ---
 
+<a name="sec-8-4"></a>
 ## 8.4 ⚙️ What Does Terraform Do?
-
 
 Terraform is used to **create, manage, modify, and delete
 infrastructure** using configuration files.
@@ -11430,8 +11237,8 @@ instead of doing everything manually.**
 
 ---
 
+<a name="sec-8-5"></a>
 ## 8.5 🏗️ How Terraform Works
-
 
 **Terraform** has a basic workflow:
 
@@ -11464,7 +11271,6 @@ apply, with destroy for removal.
 
 ### 🏗️ 1️⃣ Step 1 — Write Terraform Code
 
-
 We create **Terraform** configuration files.
 
 Common file:
@@ -11485,7 +11291,6 @@ This tells **Terraform** about an AWS EC2 resource.
 
 ### 🏗️ 2️⃣ Step 2 — `terraform init`
 
-
 Command:
 
 ```text
@@ -11501,14 +11306,12 @@ project for **Terraform** operations.
 
 ### 🧠 Remember
 
-
 ```text
 init = Initialize the Terraform project
 
 ```
 
 ### 🏗️ 3️⃣ Step 3 — `terraform validate`
-
 
 Command:
 
@@ -11521,14 +11324,12 @@ It checks whether the **Terraform** configuration is valid.
 
 ### 🧠 Remember
 
-
 ```text
 validate = Check Terraform code
 
 ```
 
 ### 🏗️ 4️⃣ Step 4 — `terraform plan`
-
 
 Command:
 
@@ -11559,14 +11360,12 @@ Important symbols:
 
 ### 🧠 Remember
 
-
 ```text
 Plan = Preview the changes
 
 ```
 
 ### 🏗️ 5️⃣ Step 5 — `terraform apply`
-
 
 Command:
 
@@ -11591,8 +11390,8 @@ AWS
 ```
 
 EC2 Created
-### 🧠 Remember
 
+### 🧠 Remember
 
 ```text
 Apply = Make the changes
@@ -11600,7 +11399,6 @@ Apply = Make the changes
 ```
 
 ### 🏗️ 6️⃣ Step 6 — `terraform destroy`
-
 
 Command:
 
@@ -11613,7 +11411,6 @@ It removes infrastructure managed by **Terraform**.
 
 ### 🧠 Remember
 
-
 ```text
 Destroy = Remove managed infrastructure
 
@@ -11621,11 +11418,10 @@ Destroy = Remove managed infrastructure
 
 ---
 
+<a name="sec-8-6"></a>
 ## 8.6 📖 What is HCL?
 
-
 ### 🔹 Definition
-
 
 **HCL** stands for **HashiCorp** Configuration Language.
 
@@ -11651,8 +11447,8 @@ HCL = Language used to write Terraform configuration.
 
 ---
 
+<a name="sec-8-7"></a>
 ## 8.7 🔧 Terraform Configuration Files
-
 
 **Terraform** configuration files contain the code that
 describes our infrastructure.
@@ -11711,19 +11507,15 @@ used for **Terraform**-related working data.
 
 ---
 
----
-
+<a name="sec-8-8"></a>
 ## 8.8 🧰 Terraform Provider
 
-
 ### 🔹 Definition
-
 
 A **Provider** is a plugin that allows **Terraform** to
 communicate with a external platform.
 
 ### 💡 Simple Meaning
-
 
 ```text
 Provider = Connection between Terraform and the platform.
@@ -11731,7 +11523,6 @@ Provider = Connection between Terraform and the platform.
 ```
 
 ### 📚 Examples
-
 
 - AWS **Provider**
 - Azure **Provider**
@@ -11765,7 +11556,6 @@ manage.
 
 ### ❓ Why do we need a Provider?
 
-
 **Terraform** itself doesn't know how to create an AWS EC2 or
 Azure VM directly.
 
@@ -11774,8 +11564,8 @@ resource definitions for that platform.
 
 ---
 
+<a name="sec-8-9"></a>
 ## 8.9 🧱 Terraform Resource
-
 
 A **Resource** represents an infrastructure component that
 **Terraform** creates or manages.
@@ -11804,7 +11594,6 @@ Here:
 
 ### 💡 Simple Meaning
 
-
 ```text
 Resource = Infrastructure we want Terraform to create/manage.
 
@@ -11812,8 +11601,8 @@ Resource = Infrastructure we want Terraform to create/manage.
 
 ---
 
+<a name="sec-8-10"></a>
 ## 8.10 🔤 Terraform Variable
-
 
 A variable is used to store a value that we can change later.
 
@@ -11838,7 +11627,6 @@ instance_type = var.instance_type
 
 ### ❓ Why use variables?
 
-
 They make **Terraform** code:
 
 - Reusable
@@ -11846,7 +11634,6 @@ They make **Terraform** code:
 - Easier to maintain
 
 ### 🛠️ How to Use a Variable?
-
 
 We use:
 
@@ -11913,8 +11700,8 @@ resource "aws_instance" "web" {
 
 ---
 
+<a name="sec-8-11"></a>
 ## 8.11 📤 Terraform Output
-
 
 An **Output** displays useful information after **Terraform**
 creates infrastructure.
@@ -11939,8 +11726,8 @@ Output = Information Terraform gives us after execution.
 
 ---
 
+<a name="sec-8-12"></a>
 ## 8.12 📒 Terraform State
-
 
 **Terraform State** is a file used by Terraform to store
 information about the infrastructure resources it manages.
@@ -11967,7 +11754,6 @@ It helps **Terraform** understand:
 
 ### 🧪 Simple Example
 
-
 **Terraform** Code
 ```text
       ↓
@@ -11984,7 +11770,6 @@ Real Infrastructure
 determine required changes.
 
 ### 📌 Terraform State Commands
-
 
 List resources
 
@@ -12025,8 +11810,8 @@ necessarily destroying the real infrastructure.
 
 ---
 
+<a name="sec-8-13"></a>
 ## 8.13 🌐 Terraform Remote State
-
 
 **Remote State** means storing the Terraform state file in a
 remote location instead of keeping it only on the local
@@ -12059,8 +11844,8 @@ a shared remote location.
 
 ---
 
+<a name="sec-8-14"></a>
 ## 8.14 🗄️ Terraform Backend
-
 
 A **Backend** determines where **Terraform** stores its state
 data.
@@ -12088,8 +11873,8 @@ the terraform.tfstate file.
 
 ---
 
+<a name="sec-8-15"></a>
 ## 8.15 📒 State Locking
-
 
 **State Locking** prevents multiple Terraform operations from
 modifying the same state at the same time.
@@ -12124,8 +11909,8 @@ Terraform operations on the same state.
 
 ---
 
+<a name="sec-8-16"></a>
 ## 8.16 💻 Terraform State Commands
-
 
 Terraform provides commands to inspect and manage the
 resources tracked in state.
@@ -12158,15 +11943,14 @@ destroying the real infrastructure.
 
 ---
 
+<a name="sec-8-17"></a>
 ## 8.17 🔌 Terraform Data Source
-
 
 A **Data Source** allows **Terraform** to read information
 about existing infrastructure or external data without
 creating that resource through the data block.
 
 ### 💡 Simple Definition
-
 
 **Data Source** = Reads existing information of resource.
 
@@ -12187,8 +11971,8 @@ Create / Manage **Resource**
 ```
 
 Read Existing Information
-### 🧪 Example
 
+### 🧪 Example
 
 Suppose an AMI already exists in AWS.
 
@@ -12226,8 +12010,8 @@ resource "aws_instance" "web" {
 
 ---
 
+<a name="sec-8-18"></a>
 ## 8.18 🧱 Terraform Module
-
 
 A **Module** is a reusable collection of **Terraform**
 configuration files.
@@ -12260,15 +12044,14 @@ Module = Reusable Terraform code.
 
 ---
 
+<a name="sec-8-19"></a>
 ## 8.19 🗄️ Terraform Registry
-
 
 **Terraform** Registry is a place where **Terraform** users
 can find, share, and reuse **Terraform modules**,
 **providers**, and **configurations**.
 
 ### 📚 Examples
-
 
 AWS modules
 
@@ -12283,14 +12066,13 @@ existing modules when needed.
 
 ---
 
+<a name="sec-8-20"></a>
 ## 8.20 🏗️ Terraform Functions
-
 
 **Terraform** provides built-in functions for manipulating
 values.
 
 ### 📚 Examples
-
 
 lookup()
 
@@ -12308,7 +12090,6 @@ contains()
 
 replace()
 
-
 Example:
 
 ```text
@@ -12324,8 +12105,8 @@ web-server-01
 
 ---
 
+<a name="sec-8-21"></a>
 ## 8.21 🔀 Conditional Expressions
-
 
 Conditional expressions allow **Terraform** to select a value
 based on a condition.
@@ -12348,8 +12129,8 @@ Otherwise     → t2.micro
 
 ---
 
+<a name="sec-8-22"></a>
 ## 8.22 🏗️ Terraform count
-
 
 **count** is a meta-argument used to create multiple instances
 of a resource.
@@ -12382,8 +12163,8 @@ count = Same resource ko multiple times create karna.
 
 ---
 
+<a name="sec-8-23"></a>
 ## 8.23 🏗️ Terraform for_each
-
 
 **for_each** is used to create multiple resource instances
 using a map or set.
@@ -12419,7 +12200,6 @@ aws_instance.server["app"]
 
 ### 🔢 count vs for_each
 
-
 **count**
 ```text
   ↓
@@ -12439,8 +12219,8 @@ keys.
 
 ---
 
+<a name="sec-8-24"></a>
 ## 8.24 🏗️ Terraform Dependency
-
 
 **Terraform** understands resource dependencies and creates
 resources in the correct order.
@@ -12466,8 +12246,8 @@ in the correct order.
 
 ---
 
+<a name="sec-8-25"></a>
 ## 8.25 📌 depends_on
-
 
 `depends_on` is used to explicitly tell Terraform that one
 resource or module depends on another resource or module.
@@ -12497,8 +12277,8 @@ resource dependency.
 
 ---
 
+<a name="sec-8-26"></a>
 ## 8.26 🏗️ Terraform Idempotency
-
 
 **Terraform** is designed to make infrastructure match the
 desired configuration.
@@ -12529,8 +12309,8 @@ Same configuration → No unnecessary changes.
 
 ---
 
+<a name="sec-8-27"></a>
 ## 8.27 🏗️ Terraform Drift
-
 
 **Drift** happens when the real infrastructure is changed
 outside **Terraform** and no longer matches the **Terraform**
@@ -12559,8 +12339,8 @@ Infrastructure ≠ **Terraform** Configuration
 
 ---
 
+<a name="sec-8-28"></a>
 ## 8.28 🏗️ Terraform Locals
-
 
 **Locals** are named values used to simplify and reuse
 expressions inside a Terraform module.
@@ -12590,8 +12370,8 @@ Terraform configuration.
 
 ---
 
+<a name="sec-8-29"></a>
 ## 8.29 🔁 Terraform Lifecycle Rules
-
 
 **Lifecycle rules** control how Terraform creates, updates,
 replaces, or destroys resources.
@@ -12634,8 +12414,8 @@ handles resource changes and deletion.
 
 ---
 
+<a name="sec-8-30"></a>
 ## 8.30 🏗️ Terraform Dynamic Block
-
 
 A **dynamic block** is used to generate repeated nested
 configuration blocks dynamically.
@@ -12650,8 +12430,8 @@ values.**
 
 ---
 
+<a name="sec-8-31"></a>
 ## 8.31 🏗️ Terraform Workspace
-
 
 A **Terraform Workspace** provides a separate state instance
 for the same Terraform configuration.
@@ -12673,8 +12453,8 @@ separate state instances.**
 
 ---
 
+<a name="sec-8-32"></a>
 ## 8.32 🏗️ Terraform Import
-
 
 **Terraform Import** is used to bring an existing
 infrastructure resource under Terraform management.
@@ -12704,8 +12484,8 @@ Terraform state so Terraform can manage it.**
 
 ---
 
+<a name="sec-8-33"></a>
 ## 8.33 🏗️ Terraform Provisioner
-
 
 A **Provisioner** runs a command or action on a local or
 remote machine during resource provisioning.
@@ -12734,13 +12514,12 @@ during resource provisioning.
 
 ---
 
+<a name="sec-8-34"></a>
 ## 8.34 🏗️ Terraform with AWS
-
 
 **Terraform** can manage many AWS services.
 
 ### 📚 Examples
-
 
 EC2
 
@@ -12794,8 +12573,8 @@ EC2 VPC   S3    RDS
 
 ---
 
+<a name="sec-8-35"></a>
 ## 8.35 🐙 Terraform with Git/GitHub
-
 
 **Terraform** files can be stored in **Git**/**GitHub**.
 
@@ -12827,8 +12606,8 @@ This allows teams to:
 
 ---
 
+<a name="sec-8-36"></a>
 ## 8.36 🏗️ Terraform with Jenkins
-
 
 **Terraform** can be integrated with **Jenkins** to automate
 infrastructure deployment.
@@ -12870,15 +12649,14 @@ AWS Infrastructure
 
 ### ⚠️ Important
 
-
 **Jenkins** → Automates the pipeline
 
 **Terraform** → Creates/manages infrastructure
 
 ---
 
+<a name="sec-8-37"></a>
 ## 8.37 🐳 Terraform with Docker
-
 
 **Terraform** can manage some **Docker** resources through a
 **Docker** provider.
@@ -12889,8 +12667,8 @@ containerizing applications.
 
 ---
 
+<a name="sec-8-38"></a>
 ## 8.38 ☸️ Terraform with Kubernetes
-
 
 **Terraform** can also manage **Kubernetes** resources using
 the **Kubernetes** provider.
@@ -12917,8 +12695,8 @@ Resources
 
 ---
 
+<a name="sec-8-39"></a>
 ## 8.39 💻 Important Terraform Commands
-
 
 Initialize
 
@@ -12988,21 +12766,18 @@ state.
 
 ---
 
+<a name="sec-8-40"></a>
 ## 8.40 🧪 Basic Terraform Practical — Create EC2
 
-
 ### 🎯 Goal
-
 
 Create an EC2 instance using **Terraform**.
 
 ### ⚙️ 1️⃣ Step 1 — Install Terraform
 
-
 Install **Terraform** on your Linux machine.
 
 ### 🪜 2️⃣ Step 2 — Create a Directory
-
 
 ```text
 mkdir terraform-ec2
@@ -13011,7 +12786,6 @@ cd terraform-ec2
 ```
 
 ### 🪜 3️⃣ Step 3 — Create `main.tf`
-
 
 Example:
 
@@ -13032,7 +12806,6 @@ region.
 
 ### 🪜 4️⃣ Step 4 — Initialize
 
-
 ```text
 terraform init
 
@@ -13040,14 +12813,12 @@ terraform init
 
 ### 🪜 5️⃣ Step 5 — Validate
 
-
 ```text
 terraform validate
 
 ```
 
 ### 🪜 6️⃣ Step 6 — Plan
-
 
 ```text
 terraform plan
@@ -13058,7 +12829,6 @@ Check what **Terraform** plans to create.
 
 ### 🪜 7️⃣ Step 7 — Apply
 
-
 ```text
 terraform apply
 
@@ -13068,11 +12838,9 @@ Confirm when **Terraform** asks.
 
 ### ✅ Result
 
-
 **Terraform** creates the EC2 instance in AWS.
 
 ### 🪜 8️⃣ Step 8 — Destroy
-
 
 When the practical is finished:
 
@@ -13085,8 +12853,8 @@ This removes the EC2 resource managed by **Terraform**.
 
 ---
 
+<a name="sec-8-41"></a>
 ## 8.41 🌍 Real-World DevOps Example
-
 
 Suppose a company needs the same infrastructure for:
 
@@ -13118,8 +12886,8 @@ configurations.
 
 ---
 
+<a name="sec-8-42"></a>
 ## 8.42 ⚖️ Terraform vs AWS Console
-
 
 | **AWS Console** | **Terraform** |
 |---|---|
@@ -13131,18 +12899,16 @@ configurations.
 
 ### 🧠 Remember
 
-
 **AWS Console** → Manual Infrastructure
 
 **Terraform** → **Infrastructure as Code**
 
 ---
 
+<a name="sec-8-43"></a>
 ## 8.43 ⚖️ Terraform vs Ansible
 
-
 ### 🟣 Terraform
-
 
 - **Mainly used to provision and manage infrastructure.**
 
@@ -13153,7 +12919,6 @@ Create VPC
 Create RDS
 
 ### ⚙️ Ansible
-
 
 - **Mainly used to configure and manage systems after they exist.**
 
@@ -13166,22 +12931,19 @@ Start service
 
 ### ⚡ Easy Difference
 
-
 **Terraform** → Create Infrastructure
 **Ansible**   → Configure Infrastructure
 
 ---
 
+<a name="sec-8-44"></a>
 ## 8.44 ⚖️ Terraform vs Jenkins
 
-
 ### 🟣 Terraform
-
 
 - **Creates and manages infrastructure.**
 
 ### 🔧 Jenkins
-
 
 - **Automates CI/CD pipelines.**
 
@@ -13207,20 +12969,18 @@ AWS Infrastructure
 
 ### ⚡ Easy Difference
 
-
 **Jenkins** → Automation of workflow
 
 **Terraform** → Automation of infrastructure
 
 ---
 
+<a name="sec-8-45"></a>
 ## 8.45 ⚖️ Terraform vs CloudFormation
-
 
 Both can be used for **Infrastructure as Code**.
 
 ### 🟣 Terraform
-
 
 **HashiCorp** tool
 
@@ -13232,7 +12992,6 @@ Uses **HCL**
 
 ### 🟠 AWS CloudFormation
 
-
 - **AWS-native IaC service**
 
 - **Mainly focused on AWS**
@@ -13241,20 +13000,13 @@ Uses **HCL**
 
 ### 🔍 Simple Difference
 
-
 **Terraform**       → Multi-provider IaC
 **CloudFormation**  → AWS-native IaC
 
 ---
 
-
----
-
-
----
-
+<a name="sec-8-46"></a>
 ## 8.46 📌 Quick Revision
-
 
 **Terraform**
 
@@ -13264,7 +13016,6 @@ Terraform = Infrastructure as Code tool
 ```
 
 ### 🎯 Main Purpose
-
 
 **Terraform** Code
 ```text
@@ -13279,7 +13030,6 @@ Terraform = Infrastructure as Code tool
 Cloud Infrastructure
 
 ### 🔄 Basic Workflow
-
 
 Write Code
 ```text
@@ -13296,7 +13046,6 @@ terraform apply
 
 ### 🔑 Important Concepts
 
-
 - **HCL** → Language used to write **Terraform** configuration
 - **Provider** → Connects **Terraform** to a platform
 - **Resource** → Infrastructure component
@@ -13308,7 +13057,6 @@ terraform apply
 
 ### 📁 Important Files
 
-
 main.tf
 variables.tf
 outputs.tf
@@ -13319,7 +13067,6 @@ terraform.tfstate
 ```
 
 ### 🔗 Terraform + DevOps
-
 
 Developer
 ```text
@@ -13351,14 +13098,13 @@ Infrastructure
 
 ### ⭐ Final Memory Line
 
-
 **Terraform** allows us to create and manage infrastructure as
 code instead of creating everything manually.
 
 ---
 
-## ⚡ Terraform Core Workflow
-
+<a name="sec-8-47"></a>
+## 8.47 ⚡ Terraform Core Workflow
 
 ```text
 Write Terraform Code
@@ -13378,8 +13124,8 @@ Infrastructure
 
 ---
 
-## 📌 Final Revision
-
+<a name="sec-8-48"></a>
+## 8.48 📌 Final Revision
 
 | **Concept** | **Easy Meaning** |
 |---|---|
@@ -13398,31 +13144,33 @@ Infrastructure
 
 > **Terraform allows us to create and manage infrastructure as code instead of creating everything manually.**
 
-
 ---
 
+<a name="part-9"></a>
 # 🅰️ PART 9 — Ansible — Configuration Management
 
 > **Ansible = Configure Many Servers From One Place Using YAML**
 
 ---
 
+<a name="sec-9-1"></a>
 ## 9.1 🅰️ What is Ansible?
-
 
 > **Ansible = Configuration Management and Automation Tool**
 
-Ansible is an open-source tool used to **configure servers, install software and deploy applications** using simple **YAML files called playbooks**.
+Ansible is an open-source **Automation** and **Configuration Management tool**.
 
-It is **agentless**: nothing needs to be installed on the servers. Ansible only uses **SSH** (and Python on the server).
+It is used to **automate repetitive tasks** on multiple servers without doing everything manually.
+
+Is uses **SSH** to **communicate** and does not require any agent on managed nodes.
 
 ### 🔹 We can use Ansible to:
 
+- ⚙️ Configure servers.
 - 📦 Install software on many servers.
-- ⚙️ Configure servers in the same way.
 - 🚀 Deploy applications.
-- 🔁 Run tasks in a fixed order (orchestration).
-- 🔐 Encrypt secrets using Vault.
+
+using simple **YAML files called playbooks**.
 
 ### ⚙️ It Provides components such as:
 
@@ -13456,8 +13204,8 @@ to manage many servers from one place.
 
 ---
 
+<a name="sec-9-2"></a>
 ## 9.2 🤔 Why Do We Use Ansible?
-
 
 Suppose a company has 100 servers and all need the same setup.
 
@@ -13494,8 +13242,8 @@ Suppose a company has 100 servers and all need the same setup.
 
 ---
 
+<a name="sec-9-3"></a>
 ## 9.3 🧰 What Does Ansible Provide?
-
 
 Ansible provides:
 
@@ -13518,8 +13266,14 @@ Ansible provides:
 
 ---
 
+<a name="sec-9-4"></a>
 ## 9.4 🧱 Ansible Architecture
 
+Ansible follows **AGENTLESS** architecture.
+
+A single Control Node manages one or more Managed Nodes.
+
+There is no need to install agent or additional software on managed nodes.
 
 ```text
 ┌────────────────────────┐
@@ -13534,16 +13288,16 @@ Ansible provides:
 
 | Component | Role |
 | --- | --- |
-| **Control Node** | Machine where Ansible runs |
-| **Managed Node** | Server managed by Ansible |
-| **Inventory** | List of managed nodes |
-| **Playbook** | YAML file with tasks |
-| **Module** | Small program that does one job |
+| **Control Node** | The machine where Ansible is installed. |
+| **Managed Node** | These are remote servers managed by Ansible. |
+| **Inventory** | Inventory is a file that contains the IP addresses or hostnames of managed nodes. |
+| **Playbook** | A Playbook is a YAML file that contains automation instructions. |
+| **Module** | Modules are pre-built components used to perform specific tasks. |
 
 ---
 
+<a name="sec-9-5"></a>
 ## 9.5 ⚙️ Installation and First Test
-
 
 ```bash
 sudo apt update
@@ -13560,10 +13314,21 @@ ssh-copy-id user@<managed-node-ip>
 
 ---
 
+<a name="sec-9-6"></a>
 ## 9.6 📋 Inventory
 
+Inventory is a file where we store the IP addresses or hostnames of managed nodes.
 
 Inventory tells Ansible **which servers** to manage.
+
+It can group servers based on their roles.
+
+### Types
+
+| Types |  |
+| --- | --- |
+| **Static Inventory** | Manually created file (INI or YAML). |
+| **Dynamic Inventory** | Generated automatically using scripts or plugins (AWS, Azure, GCP, etc). |
 
 `inventory.ini`:
 
@@ -13575,9 +13340,6 @@ web2 ansible_host=10.0.1.11
 [db]
 db1 ansible_host=10.0.2.10
 
-[all:vars]
-ansible_user=ubuntu
-ansible_ssh_private_key_file=~/.ssh/id_rsa
 ```
 
 - 🌐 `[web]`, `[db]` are **groups**
@@ -13586,10 +13348,10 @@ ansible_ssh_private_key_file=~/.ssh/id_rsa
 
 ---
 
+<a name="sec-9-7"></a>
 ## 9.7 💻 Ad-Hoc Commands
 
-
-One-line tasks without a playbook.
+Ansible Ad-hoc Commands are used to execute single tasks on managed nodes directly from the command line without creating an Ansible Playbook.
 
 ```bash
 ansible all -i inventory.ini -m ping
@@ -13606,10 +13368,12 @@ ansible all -i inventory.ini -a "uptime"
 
 ---
 
+<a name="sec-9-8"></a>
 ## 9.8 📜 Playbook
 
+A **Playbook** is a **YAML** file that contains **automation instructions**.
 
-A **playbook** is a YAML file with one or more **plays**. A play maps **hosts** to **tasks**.
+We can execute multiple tasks through a single **Playbook**.
 
 ```yaml
 ---
@@ -13641,28 +13405,36 @@ ansible-playbook -i inventory.ini site.yml --syntax-check
 
 ---
 
-## 9.9 🧩 Common Modules
+<a name="sec-9-9"></a>
+## 9.9 🧩 Modules
 
+Ansible Modules are used to perform different tasks on remote servers automatically.
+
+**We can use Modules to manage:**
+
+- Files
+- Users
+- Services
+- System
+- and Install Softwares
+
+**Commonly used Ansible Modules:**
 
 | Module | Use |
 | --- | --- |
-| `ping` | Test connection |
-| `apt` / `yum` / `package` | Install packages |
-| `copy` | Copy a file to a node |
-| `template` | Copy a file with variables (Jinja2) |
-| `file` | Create / delete files, set permissions |
-| `service` / `systemd` | Start / stop / enable services |
-| `user` | Manage users |
-| `command` / `shell` | Run commands |
-| `git` | Clone repositories |
-| `docker_container` | Manage containers |
+| `apt` / `yum` / `package` | Used to install, update, and remove software packages |
+| `copy` | Used to copy files from the Control Node to Managed Nodes. |
+| `file` | Used to create, delete, and manage files and directories. |
+| `service` / `systemd` | Used to manage services on remote servers. Start / stop / enable services |
+| `command` | Used to execute Linux commands on remote servers. |
+| `git` | Used to manage/Clone Git repositories on remote servers. |
 
 > 🧠 Prefer **modules** over `shell`/`command`. Modules are idempotent.
 
 ---
 
+<a name="sec-9-10"></a>
 ## 9.10 🔁 Idempotency
-
 
 Idempotent = **running it many times gives the same result**.
 
@@ -13675,22 +13447,128 @@ Task result colors: `ok` (no change), `changed` (something changed), `failed`, `
 
 ---
 
+<a name="sec-9-11"></a>
 ## 9.11 🔤 Variables, Facts and Conditions
 
+### Variables:
 
-**Variables:**
+Ansible Variables are used to store values that we can resuse in Playbooks. 
+
+**We can store values like:**
+
+- package names
+- usernames
+- IP addresses
+- configuration details
+
+in Ansible Playbooks.
+
+It make Playbooks flexible, reusable and easier to maintain.
+
+**We can define variables using:**
+
+- vars keyword
+- inventory files
+- external files
+- command-line arguments.
+
+**Example:**
+
+vars:
+  package_name: nginx
+
+**Here:**
+
+- vars – Defines variables.
+- package_name – Variable name.
+- nginx – Variable value.
+
+**To access the variable:**
+
+name: "{{ package_name }}"
+
+### How to Define Variables?
+
+**A. Playbook Variables**
+
+Variables defined inside a Playbook using vars.
 
 ```yaml
-vars:
-  app_port: 8080
-tasks:
-  - debug:
-      msg: "App runs on {{ app_port }}"
+---
+- name: Install Software
+  hosts: webservers
+  become: yes
+
+  vars:
+    package_name: nginx
+
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: "{{ package_name }}"
+        state: present
 ```
 
-**Facts** = information Ansible gathers about a node (OS, IP, memory): `ansible_facts`, `ansible_distribution`.
+**B. Inventory Variables**
 
-**Conditions (`when`):**
+Variables defined inside the Inventory file.
+
+```
+[webservers]
+web1 ansible_host=192.168.1.10 ansible_user=ubuntu
+web2 ansible_host=192.168.1.11 ansible_user=ubuntu
+```
+
+**C. External Variables**
+
+Variables stored in a separate YAML file.
+
+**vars.yaml**
+
+```vars.yaml
+package_name: nginx
+service_name: nginx
+```
+
+**Playbook**
+
+```
+---
+- name: Install Software
+  hosts: webservers
+  become: yes
+
+  vars_files:
+    - vars.yml
+
+  tasks:
+    - name: Install Nginx
+      apt:
+        name: "{{ package_name }}"
+        state: present
+```
+
+**D. Extra Variables**
+
+Variables passed directly through the command line.
+
+```
+ansible-playbook install.yml -e "package_name=nginx"
+```
+
+Here, -e stands for --extra-vars.
+
+## Facts
+
+Fact are system information (OS, IP, memory) collected from Managed Nodes, which is stored in `ansible_facts` variable.
+
+## Conditions (`when`):
+
+Conditions are used to run tasks only when a condition is true.
+
+Ansible uses the **when** keyword to define conditions.
+
+### Example:
 
 ```yaml
 - name: Install on Ubuntu only
@@ -13699,25 +13577,16 @@ tasks:
   when: ansible_distribution == "Ubuntu"
 ```
 
-**Loops:**
-
-```yaml
-- name: Install packages
-  apt:
-    name: "{{ item }}"
-    state: present
-  loop:
-    - git
-    - curl
-    - unzip
-```
-
 ---
 
+<a name="sec-9-12"></a>
 ## 9.12 🔔 Handlers
 
+Ansible Handlers are special tasks that run only when notified by other task.
 
-A **handler** runs only when it is **notified** by a changed task (e.g. restart a service after config change).
+They are executed end of the Playbook.
+
+### Example:
 
 ```yaml
 tasks:
@@ -13736,28 +13605,24 @@ handlers:
 
 ---
 
-## 9.13 📄 Templates (Jinja2)
-
-
-Files with variables, ending in `.j2`.
-
-`nginx.conf.j2`:
-
-```text
-server {
-    listen {{ app_port }};
-    server_name {{ ansible_hostname }};
-}
-```
-
-Used with the `template` module → the final file is created on each node with its own values.
-
----
-
+<a name="sec-9-14"></a>
 ## 9.14 🧱 Roles
 
+A **role** is a **reusable, organized package** of tasks, variables and handlers.
 
-A **role** is a **reusable, organized package** of tasks, variables, templates and handlers.
+**Example:**
+
+Suppose we are managing a web server using Ansible.
+
+**We need to:**
+
+1. Install Nginx.
+2. Configure Nginx.
+3. Copy website files.
+4. Start Nginx.
+5. Restart Nginx when configuration changes.
+   
+Instead of writing everything in one large Playbook, we can organize these tasks inside an Nginx Role.
 
 ```text
 roles/
@@ -13787,10 +13652,17 @@ ansible-galaxy init nginx
 
 ---
 
+<a name="sec-9-15"></a>
 ## 9.15 🔐 Ansible Vault
 
+Ansible Vault is a feature of Ansible used to **encrypt** and **protect sensitive data**.
 
-Vault **encrypts sensitive data** (passwords, keys).
+**Such as:**
+
+- Passwords
+- API keys
+- SSH credentials
+- Other confidential information.
 
 ```bash
 ansible-vault create secrets.yml
@@ -13803,8 +13675,8 @@ ansible-playbook site.yml --ask-vault-pass
 
 ---
 
+<a name="sec-9-16"></a>
 ## 9.16 🔗 Ansible in CI/CD and DevOps
-
 
 ```text
 Terraform → creates servers
@@ -13823,8 +13695,8 @@ stage('Deploy with Ansible') {
 
 ---
 
+<a name="sec-9-17"></a>
 ## 9.17 ⚖️ Ansible vs Terraform
-
 
 | Point | Ansible | Terraform |
 | --- | --- | --- |
@@ -13838,8 +13710,8 @@ stage('Deploy with Ansible') {
 
 ---
 
+<a name="sec-9-18"></a>
 ## 9.18 🏗️ Real Example: Deploy a Web App on 3 Servers
-
 
 ### 🎯 Requirement
 
@@ -13849,8 +13721,8 @@ Deploy the same Java web application on **3 servers** with one command.
 
 ```text
 ┌──────────────┐   SSH   ┌──────────┐
-│ 🖥️ Control    │────────►│ 🖥️ web1   │
-│ Node         │────────►│ 🖥️ web2   │   ← [web] group in inventory
+│ 🖥️ Control   │────────►│ 🖥️ web1 │
+│ Node         │────────►│ 🖥️ web2 │   ← [web] group in inventory
 │ (Ansible)    │────────►│ 🖥️ web3   │
 └──────────────┘         └──────────┘
         ▲
@@ -13879,8 +13751,8 @@ Deploy the same Java web application on **3 servers** with one command.
 
 ---
 
+<a name="sec-9-19"></a>
 ## 9.19 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -13894,8 +13766,8 @@ Debug with `-v`, `-vvv`, and the `debug` module.
 
 ---
 
+<a name="sec-9-20"></a>
 ## 9.20 📌 Ansible Quick Revision
-
 
 - 🅰️ Ansible = **agentless** automation tool using **SSH + YAML**
 - 🖥️ Parts: Control Node, Managed Node, Inventory, Playbook, Module
@@ -13907,8 +13779,8 @@ Debug with `-v`, `-vvv`, and the `debug` module.
 
 ---
 
+<a name="sec-9-21"></a>
 ## 9.21 🧠⚡ Ansible One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -13923,8 +13795,8 @@ Debug with `-v`, `-vvv`, and the `debug` module.
 
 ---
 
+<a name="sec-9-22"></a>
 ## 9.22 🗺️ Ansible Learning Map
-
 
 ```text
 Ansible
@@ -13938,8 +13810,8 @@ Ansible
 
 ---
 
+<a name="sec-9-23"></a>
 ## 9.23 ⭐ Ansible Final Memory
-
 
 ```text
 How to manage many servers together?   → Ansible
@@ -13951,17 +13823,17 @@ How to protect passwords?              → Ansible Vault
 
 > **Ansible configures and deploys to many servers at once using simple YAML playbooks, without any agent.**
 
-
 ---
 
+<a name="part-10"></a>
 # 🔥 PART 10 — Prometheus — Monitoring and Alerting
 
 > **Prometheus = Collects Metrics and Sends Alerts**
 
 ---
 
+<a name="sec-10-1"></a>
 ## 10.1 🔥 What is Prometheus?
-
 
 > **Prometheus = Monitoring and Alerting System**
 
@@ -14011,8 +13883,8 @@ to monitor systems and raise alerts.
 
 ---
 
+<a name="sec-10-2"></a>
 ## 10.2 🤔 Why Do We Use Prometheus?
-
 
 Suppose an application runs on many servers and containers.
 
@@ -14049,8 +13921,8 @@ Suppose an application runs on many servers and containers.
 
 ---
 
+<a name="sec-10-3"></a>
 ## 10.3 🧰 What Does Prometheus Provide?
-
 
 Prometheus provides:
 
@@ -14072,8 +13944,8 @@ Prometheus provides:
 
 ---
 
+<a name="sec-10-4"></a>
 ## 10.4 🧱 Prometheus Architecture
-
 
 ```text
 ┌───────────────┐   ┌─────────────────┐
@@ -14100,8 +13972,8 @@ Prometheus provides:
 
 ---
 
+<a name="sec-10-5"></a>
 ## 10.5 📊 Metric Types
-
 
 | Type | Meaning | Example |
 | --- | --- | --- |
@@ -14119,8 +13991,8 @@ http_requests_total{method="GET", status="200"}  1027
 
 ---
 
+<a name="sec-10-6"></a>
 ## 10.6 ⚙️ Installation and Configuration
-
 
 Run with Docker:
 
@@ -14162,8 +14034,8 @@ scrape_configs:
 
 ---
 
+<a name="sec-10-7"></a>
 ## 10.7 🔌 Exporters
-
 
 Exporters turn system data into Prometheus metrics at `/metrics`.
 
@@ -14183,8 +14055,8 @@ docker run -d --name node-exporter -p 9100:9100 prom/node-exporter
 
 ---
 
+<a name="sec-10-8"></a>
 ## 10.8 🔎 PromQL Basics
-
 
 | Query | Meaning |
 | --- | --- |
@@ -14205,8 +14077,8 @@ CPU usage % example:
 
 ---
 
+<a name="sec-10-9"></a>
 ## 10.9 🚨 Alerting
-
 
 **Alert rule** (`alert_rules.yml`):
 
@@ -14235,8 +14107,8 @@ Alert states: `Inactive → Pending → Firing`.
 
 ---
 
+<a name="sec-10-10"></a>
 ## 10.10 ☸️ Prometheus in Kubernetes
-
 
 - ☸️ Prometheus discovers Pods and Services using **Kubernetes service discovery**
 - 🔥 Easiest setup: **kube-prometheus-stack** Helm chart (Prometheus + Alertmanager + Grafana + exporters)
@@ -14249,8 +14121,8 @@ helm install monitoring prometheus-community/kube-prometheus-stack
 
 ---
 
+<a name="sec-10-11"></a>
 ## 10.11 💾 Storage and Retention
-
 
 - ⏱️ Data is stored in a local **TSDB** (time-series database)
 - ⏱️ Default retention is **15 days** (`--storage.tsdb.retention.time` to change)
@@ -14258,8 +14130,8 @@ helm install monitoring prometheus-community/kube-prometheus-stack
 
 ---
 
+<a name="sec-10-12"></a>
 ## 10.12 ⚖️ Pull vs Push Model
-
 
 | Model | Meaning | Tool |
 | --- | --- | --- |
@@ -14270,8 +14142,8 @@ Pull helps to know easily if a target is **down** (`up == 0`).
 
 ---
 
+<a name="sec-10-13"></a>
 ## 10.13 🔗 Prometheus in DevOps
-
 
 ```text
 Servers / Docker / Kubernetes / Jenkins → Exporters → Prometheus → Grafana dashboards
@@ -14283,8 +14155,8 @@ Servers / Docker / Kubernetes / Jenkins → Exporters → Prometheus → Grafana
 
 ---
 
+<a name="sec-10-14"></a>
 ## 10.14 🏗️ Real Example: Monitor 2 Web Servers
-
 
 ### 🎯 Requirement
 
@@ -14323,8 +14195,8 @@ Monitor **two web servers**, see their CPU and memory, and get a **Slack alert**
 
 ---
 
+<a name="sec-10-15"></a>
 ## 10.15 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -14338,8 +14210,8 @@ Check config: `promtool check config prometheus.yml`. Check targets: `Status →
 
 ---
 
+<a name="sec-10-16"></a>
 ## 10.16 📌 Prometheus Quick Revision
-
 
 - 🔥 Prometheus = **metrics monitoring + alerting**, **pull model**
 - ⏱️ Stores **time-series** data in its TSDB
@@ -14352,8 +14224,8 @@ Check config: `promtool check config prometheus.yml`. Check targets: `Status →
 
 ---
 
+<a name="sec-10-17"></a>
 ## 10.17 🧠⚡ Prometheus One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -14368,8 +14240,8 @@ Check config: `promtool check config prometheus.yml`. Check targets: `Status →
 
 ---
 
+<a name="sec-10-18"></a>
 ## 10.18 🗺️ Prometheus Learning Map
-
 
 ```text
 Prometheus
@@ -14384,8 +14256,8 @@ Prometheus
 
 ---
 
+<a name="sec-10-19"></a>
 ## 10.19 ⭐ Prometheus Final Memory
-
 
 ```text
 How to collect server / app metrics?    → Prometheus + Exporters
@@ -14397,17 +14269,17 @@ How to show graphs?                     → Grafana
 
 > **Prometheus scrapes metrics from targets, stores them as time series, and raises alerts when something goes wrong.**
 
-
 ---
 
+<a name="part-11"></a>
 # 📊 PART 11 — Grafana — Dashboards and Visualization
 
 > **Grafana = Turns Monitoring Data into Dashboards**
 
 ---
 
+<a name="sec-11-1"></a>
 ## 11.1 📊 What is Grafana?
-
 
 > **Grafana = Visualization and Dashboard Platform**
 
@@ -14457,8 +14329,8 @@ to visualize and monitor data.
 
 ---
 
+<a name="sec-11-2"></a>
 ## 11.2 🤔 Why Do We Use Grafana?
-
 
 Suppose metrics are stored in Prometheus, but only raw numbers are visible.
 
@@ -14495,8 +14367,8 @@ Suppose metrics are stored in Prometheus, but only raw numbers are visible.
 
 ---
 
+<a name="sec-11-3"></a>
 ## 11.3 🧰 What Does Grafana Provide?
-
 
 Grafana provides:
 
@@ -14519,8 +14391,8 @@ Grafana provides:
 
 ---
 
+<a name="sec-11-4"></a>
 ## 11.4 🧱 Grafana Architecture
-
 
 ```text
 ┌──────────────────────────────┐
@@ -14542,8 +14414,8 @@ Grafana provides:
 
 ---
 
+<a name="sec-11-5"></a>
 ## 11.5 ⚙️ Installation
-
 
 ```bash
 docker run -d --name grafana -p 3000:3000 grafana/grafana
@@ -14555,8 +14427,8 @@ docker run -d --name grafana -p 3000:3000 grafana/grafana
 
 ---
 
+<a name="sec-11-6"></a>
 ## 11.6 🔌 Data Sources
-
 
 `Connections → Data sources → Add data source`
 
@@ -14573,8 +14445,8 @@ Prometheus data source URL example: `http://prometheus:9090`.
 
 ---
 
+<a name="sec-11-7"></a>
 ## 11.7 🧩 Dashboards and Panels
-
 
 - 📋 **Dashboard** = a page with many panels
 - 🔎 **Panel** = one visualization with a query
@@ -14598,8 +14470,8 @@ Example panel query (Prometheus):
 
 ---
 
+<a name="sec-11-8"></a>
 ## 11.8 🔁 Variables and Templating
-
 
 **Variables** make one dashboard work for many servers / environments.
 
@@ -14613,8 +14485,8 @@ Now users **select a server from a dropdown** and all panels update.
 
 ---
 
+<a name="sec-11-9"></a>
 ## 11.9 📥 Importing Ready-Made Dashboards
-
 
 - 📊 Grafana has a public dashboard library at **grafana.com/dashboards**
 - 📋 Use `Dashboards → New → Import` and enter the dashboard **ID**
@@ -14626,8 +14498,8 @@ Import ID → choose Prometheus data source → Import → dashboard ready
 
 ---
 
+<a name="sec-11-10"></a>
 ## 11.10 🚨 Grafana Alerting
-
 
 ```text
 Alert Rule → Notification Policy → Contact Point → Slack / Email / PagerDuty
@@ -14646,8 +14518,8 @@ States: `Normal → Pending → Firing`.
 
 ---
 
+<a name="sec-11-11"></a>
 ## 11.11 👥 Users, Teams and Permissions
-
 
 | Role | Can do |
 | --- | --- |
@@ -14660,8 +14532,8 @@ States: `Normal → Pending → Firing`.
 
 ---
 
+<a name="sec-11-12"></a>
 ## 11.12 🧾 Provisioning (Config as Code)
-
 
 Provisioning creates data sources and dashboards **from files**, not by clicking.
 
@@ -14681,8 +14553,8 @@ Dashboards are stored as **JSON** and can be kept in Git.
 
 ---
 
+<a name="sec-11-13"></a>
 ## 11.13 🔗 Grafana in DevOps
-
 
 ```text
 Servers → Node Exporter ┐
@@ -14695,8 +14567,8 @@ Typical stack: **Prometheus + Grafana** (metrics), **Loki + Grafana** (logs).
 
 ---
 
+<a name="sec-11-14"></a>
 ## 11.14 ☸️ Grafana in Kubernetes
-
 
 Install the whole monitoring stack with Helm:
 
@@ -14709,8 +14581,8 @@ This installs **Prometheus, Alertmanager, Grafana** and ready dashboards for Nod
 
 ---
 
+<a name="sec-11-15"></a>
 ## 11.15 🏗️ Real Example: Server Monitoring Dashboard
-
 
 ### 🎯 Requirement
 
@@ -14747,8 +14619,8 @@ Give the team **one dashboard** to see all servers, with an **alert on high CPU*
 
 ---
 
+<a name="sec-11-16"></a>
 ## 11.16 🧯 Troubleshooting
-
 
 | Problem | Reason / Fix |
 | --- | --- |
@@ -14760,8 +14632,8 @@ Give the team **one dashboard** to see all servers, with an **alert on high CPU*
 
 ---
 
+<a name="sec-11-17"></a>
 ## 11.17 📌 Grafana Quick Revision
-
 
 - 📊 Grafana = **visualization + alerting**; it **does not collect or store metrics itself**
 - 🔌 Port **3000**, default login `admin / admin`
@@ -14774,8 +14646,8 @@ Give the team **one dashboard** to see all servers, with an **alert on high CPU*
 
 ---
 
+<a name="sec-11-18"></a>
 ## 11.18 🧠⚡ Grafana One-Line Memory
-
 
 | Topic | Easy Memory |
 | --- | --- |
@@ -14789,8 +14661,8 @@ Give the team **one dashboard** to see all servers, with an **alert on high CPU*
 
 ---
 
+<a name="sec-11-19"></a>
 ## 11.19 🗺️ Grafana Learning Map
-
 
 ```text
 Grafana
@@ -14805,8 +14677,8 @@ Grafana
 
 ---
 
+<a name="sec-11-20"></a>
 ## 11.20 ⭐ Grafana Final Memory
-
 
 ```text
 How to see metrics as graphs?          → Grafana
@@ -14817,7 +14689,6 @@ How to get notified?                   → Alert Rule → Contact Point
 ```
 
 > **Grafana turns monitoring data from many sources into dashboards and alerts that people can understand quickly.**
-
 
 ---
 
